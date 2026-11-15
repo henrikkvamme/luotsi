@@ -1,0 +1,12 @@
+{
+  "endpoint": "kling/v4/video-to-video/edit",
+  "seconds": 8,
+  "usd_per_second": 0.235,
+  "args": {
+    "video_url": "@gen/in/walk-5-13.mp4",
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "keep_audio": false,
+    "prompt": "Edit @Video1. Remove the man in the black sweater and dark trousers who walks ahead in the centre of the frame, and fill in the hall floor and background behind him. Keep everything else the same: the first-person walking camera motion, the dark event hall, the white pointed tent, the lit drink fridges at the far wall, and the other people, including the person who crosses the path close to the camera. Extend the picture to a 16:9 widescreen frame by continuing the same hall to the left and right. First-person POV at eye height, natural head bob, no body visible. No text."
+  }
+}

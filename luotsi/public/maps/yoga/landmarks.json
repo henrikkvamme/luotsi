@@ -1,0 +1,3210 @@
+{
+ "version": 1,
+ "mapId": "yoga",
+ "spotter": "claude-opus-5-5",
+ "keyframesRead": 92,
+ "proposedPlaceIds": [
+  "stairs",
+  "purple-bench",
+  "rukoushuone-praying-room",
+  "c-porrashuone",
+  "b-porrashuone",
+  "emergency-exit",
+  "coat-hooks",
+  "emergency-exit-2",
+  "bench",
+  "level-b6"
+ ],
+ "levels": [
+  {
+   "index": 0,
+   "name": "B6",
+   "height": 1.516,
+   "keyframes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "keyframe": 0,
+   "level": 0,
+   "caption": "A long narrow white corridor with a small black rack on the left, a fire alarm on the right wall, and a door at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 1,
+   "level": 0,
+   "caption": "A closed white door to stairwell C, with a green emergency exit sign above it and the word C-PORRASHUONE printed over the door.",
+   "texts": [
+    "C-PORRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 2,
+   "level": 0,
+   "caption": "A plain white wall with a white-framed glass door partly visible on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 3,
+   "level": 0,
+   "caption": "A close view of a white-framed glass door with frosted glass, with the words HYPE YOGA visible mirrored through the glass.",
+   "texts": [
+    "HYPE YOGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 4,
+   "level": 0,
+   "caption": "A white-framed glass door on the left with a card reader, light switch and wall socket on the wall beside it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 5,
+   "level": 0,
+   "caption": "A close view of a white-framed frosted glass door with the words HYPE YOGA printed on it, seen mirrored from this side.",
+   "texts": [
+    "HYPE YOGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 6,
+   "level": 0,
+   "caption": "A white-framed glass door on the right side, partly cut off, next to a plain cream wall; the frame is slightly blurred.",
+   "texts": [
+    "OGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 7,
+   "level": 0,
+   "caption": "A close, blurred view of a white door with a door closer at the top and a red label reading C-PORRASHUONE, the C stairwell.",
+   "texts": [
+    "C-PORRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 8,
+   "level": 0,
+   "caption": "A blurred white corridor wall with a red fire alarm bell, a red fire sign and a red alarm button, and a white door on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 10,
+   "level": 0,
+   "caption": "A narrow white corridor with a black shoe rack and a vase of dried grass on the left, black wall hooks on the right, and a white wall at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 12,
+   "level": 0,
+   "caption": "A narrow white corridor with a black shoe rack and dried pampas grass on the left, black wall hooks on the right, and a turn at the far end under a green exit light.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 14,
+   "level": 0,
+   "caption": "A narrow white corridor with a black shoe rack on the left, coat hooks on the right wall, a vase of dried grass at the end, and a door with a green exit sign on the right near the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 16,
+   "level": 0,
+   "caption": "A narrow white corridor with black shoe racks on the left, a coat hook on the right wall, a vase of dried grass at the end, and a glass door with a green exit sign on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 18,
+   "level": 0,
+   "caption": "A short grey corridor with a vase of dried pampas grass in the far corner, a door on the left, a coat hook rack on the right wall, and a glass door with a green sign above it on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 19,
+   "level": 0,
+   "caption": "A short grey corridor with a vase of dried pampas grass in the far left corner and a glass door with a green exit sign above it on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 21,
+   "level": 0,
+   "caption": "A plain grey corner of a room with a tall patterned vase of dried pampas grass on the floor and paper notices taped to the left wall under a partly visible sign.",
+   "texts": [
+    "OGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 23,
+   "level": 0,
+   "caption": "A plain white wall with a glass door with a closer arm on the right edge, partly cut off, and a green sign above it.",
+   "texts": [
+    "B-PO"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 24,
+   "level": 0,
+   "caption": "A glass door marked B-PORRASHUONE leading to a stairwell, with a paper note taped on the glass and a handrail visible behind it.",
+   "texts": [
+    "B-PORRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 25,
+   "level": 0,
+   "caption": "A closed glass door with a handle on the right and a paper notice taped to it, looking through to a corridor that ends in glass double doors.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 26,
+   "level": 0,
+   "caption": "A partly open white door with a green-labelled door holder, leading into a stairwell with a handrail visible through the gap.",
+   "texts": [
+    "VEGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 27,
+   "level": 0,
+   "caption": "A glass door with orange lettering ending in \"RRASHUONE\" and a paper note taped on it, a green emergency exit sign above, and a hallway with a glass door visible beyond.",
+   "texts": [
+    "RRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 28,
+   "level": 0,
+   "caption": "A close view of a glass door with a lever handle and a green emergency door release box on the frame, looking through to a lobby with another set of glass doors.",
+   "texts": [
+    "VEDA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 31,
+   "level": 0,
+   "caption": "Inside a white stairwell looking down a flight of grey steps, with a double steel handrail on the left wall and a landing ahead.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 32,
+   "level": 0,
+   "caption": "A stairwell landing with a staircase going up straight ahead, steps going down on the right with metal handrails, and a glass door on the left.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 33,
+   "level": 0,
+   "caption": "A white corridor with a wall screen and double handrails on the left, the letters B6 painted low on the wall, and a glass door at the end on the right.",
+   "texts": [
+    "B6"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 34,
+   "level": 0,
+   "caption": "A large wall-mounted screen showing a blue H logo on a white background, with a metal handrail running along the bottom of the frame.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 35,
+   "level": 0,
+   "caption": "A narrow white corridor with double steel handrails and a dark panel on the left wall, leading to a glass door ahead on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 36,
+   "level": 0,
+   "caption": "A stairwell with grey steps rising to the right along a wall with a double metal handrail, a round wall lamp, and a glass door on the left.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 37,
+   "level": 0,
+   "caption": "Inside a stairwell on a landing, with a flight of grey steps going up on the left beside a central pillar with metal handrails, and a landing with more handrail on the right.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 38,
+   "level": 0,
+   "caption": "A stairwell landing with a white glass-paneled door on the left, showing a massage chair beyond, and a staircase with a metal handrail going up on the right.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 39,
+   "level": 0,
+   "caption": "A closed glass door with a metal handle, leading to a bright stairwell lobby marked B-PORRA, with a wheelchair-symbol door on the left behind the glass.",
+   "texts": [
+    "B-PORRA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 44,
+   "level": 0,
+   "caption": "A plain white room corner with a glass door on the left marked with a wheelchair symbol and a black massage chair against the right wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 46,
+   "level": 0,
+   "caption": "A plain grey wall with a black massage chair and a small black coin box standing against it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 47,
+   "level": 0,
+   "caption": "A white corridor with coat hooks and a shoe rack on the left wall, orange lockers ahead, a purple bench on the right, and glass doors at the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 48,
+   "level": 0,
+   "caption": "A white corridor with a glass door on the right opening onto a stairwell with grey steps and a metal handrail; a red fire alarm and a card reader are on the wall beside the door.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 49,
+   "level": 0,
+   "caption": "A white-framed glass double door, seen from just outside the stairwell, opens onto a staircase with metal handrails going up to the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 50,
+   "level": 0,
+   "caption": "An open grey door on the right leads into a stairwell with steps going up and metal handrails; on the wall to the left are a fire alarm, a red call point and a green door-release button.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 51,
+   "level": 0,
+   "caption": "A plain grey corner of a room with a small wall-mounted screen on the left and a door frame on the right with a fire alarm bell, a red alarm button, a green door release button and a card reader.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 52,
+   "level": 0,
+   "caption": "A white corridor with orange lockers on the left, a purple bench along the right wall, and a glass door at the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 54,
+   "level": 0,
+   "caption": "A white corridor with coat hooks and a shoe rack on the left, orange lockers ahead, and a glass double door at the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 56,
+   "level": 0,
+   "caption": "A white corridor with orange lockers on the left, a shoe rack in the front left corner, and a glass door at the end with a sign above it.",
+   "texts": [
+    "HYPE MOVE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 58,
+   "level": 0,
+   "caption": "A grey hallway with orange numbered lockers on the left and a glass double door labelled HYPE MOVE straight ahead.",
+   "texts": [
+    "HYPE MOVE",
+    "6",
+    "9",
+    "12",
+    "15",
+    "8",
+    "11",
+    "14",
+    "2",
+    "7",
+    "10",
+    "13",
+    "1",
+    "4"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 60,
+   "level": 0,
+   "caption": "A grey hallway with orange numbered lockers on the left and a glass double door labelled HYPE MOVE straight ahead, with a dark doormat in front of it.",
+   "texts": [
+    "HYPE MOVE",
+    "6",
+    "9",
+    "12",
+    "15",
+    "18",
+    "8",
+    "11",
+    "14",
+    "7",
+    "10",
+    "13",
+    "16",
+    "1",
+    "2",
+    "4"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 62,
+   "level": 0,
+   "caption": "A hallway with orange numbered lockers on the left and a glass double door labelled HYPE MOVE ahead, with a doormat in front of it.",
+   "texts": [
+    "HYPE MOVE",
+    "15",
+    "18",
+    "11",
+    "14",
+    "17",
+    "13",
+    "16",
+    "10",
+    "12"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 64,
+   "level": 0,
+   "caption": "A glass double door labelled HYPE MOVE straight ahead with a doormat in front, and orange numbered lockers on the left.",
+   "texts": [
+    "HYPE MOVE",
+    "18",
+    "17",
+    "16"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 66,
+   "level": 0,
+   "caption": "A white-framed glass door labelled HYPE MOVE, with a room of red lockers and white bins visible through the glass and a card reader on the right.",
+   "texts": [
+    "HYPE MOVE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 67,
+   "level": 0,
+   "caption": "A bank of orange lockers numbered 7 to 18 standing against a grey wall.",
+   "texts": [
+    "9",
+    "12",
+    "15",
+    "18",
+    "8",
+    "11",
+    "14",
+    "17",
+    "7",
+    "10",
+    "13",
+    "16"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 69,
+   "level": 0,
+   "caption": "A bank of orange lockers numbered 3, 6 and 5 with electronic locks, locker 3 standing open, and the wearer's hand reaching toward locker 6.",
+   "texts": [
+    "3",
+    "6",
+    "5"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 71,
+   "level": 0,
+   "caption": "A wall of orange numbered lockers with digital locks, with locker 5 and an upper locker door standing open.",
+   "texts": [
+    "5",
+    "8",
+    "11",
+    "7",
+    "10",
+    "13",
+    "4"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 72,
+   "level": 0,
+   "caption": "A dark doormat in front of a white-framed glass double door, with a door access reader and a grey information sign on the wall to the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 73,
+   "level": 0,
+   "caption": "A bank of orange numbered lockers against a grey wall, with locker 17 door standing slightly open.",
+   "texts": [
+    "12",
+    "15",
+    "18",
+    "11",
+    "14",
+    "17",
+    "13",
+    "16"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 74,
+   "level": 0,
+   "caption": "A pale wall with a white-framed glass double door labelled HYPE MOVE, with orange lockers and a white bin visible through the glass.",
+   "texts": [
+    "HYPE MOVE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 75,
+   "level": 0,
+   "caption": "A corner of a white entry area with a purple notice board and card readers on the left wall and a glass door on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 76,
+   "level": 0,
+   "caption": "A double glass door with metal frames, through which a bright corridor and a handrail along a ramp or stairs on the left are visible, with a green exit sign above at the top left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 77,
+   "level": 0,
+   "caption": "A white wall with a recessed fire hose cabinet marked with red fire equipment signs and a small access panel above it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 78,
+   "level": 0,
+   "caption": "A corridor with a long purple bench along the white wall on the left, a metal cabinet hatch in the wall, and glass doors at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 80,
+   "level": 0,
+   "caption": "A white corridor with exposed ceiling pipes, a black and grey massage chair against the right wall, and glass double doors at the end leading to another hallway.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 82,
+   "level": 0,
+   "caption": "A plain white corridor with exposed ceiling pipes, a large black massage chair against the right wall, and glass double doors ahead leading to a lobby.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 83,
+   "level": 0,
+   "caption": "A white corridor ending in grey-framed glass double doors that lead to a hallway with wood-panelled walls, with a large black massage chair on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 85,
+   "level": 0,
+   "caption": "A light grey corridor ending at grey-framed glass double doors, with a lobby and wooden wall visible beyond and a black box on the floor to the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 87,
+   "level": 0,
+   "caption": "A grey-framed glass double door in front of you, leading to a corridor with a doormat and glass doors at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 89,
+   "level": 0,
+   "caption": "Glass doors to stairwell B on the left, marked B-PORRASHUONE under a green exit sign, and another glass door on the right leading to a wood-panelled area.",
+   "texts": [
+    "B-PORRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 91,
+   "level": 0,
+   "caption": "A white door edge with a green emergency door release in the foreground, a corridor to the right with handrails, a wall screen and a large B6 marking, and a handrail on the left.",
+   "texts": [
+    "VEDA",
+    "B6"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 92,
+   "level": 0,
+   "caption": "A glass door is being opened from a stairwell landing, with stairs and a handrail on the left and a grey corridor leading to another glass door ahead, with 'B6' painted on the right wall.",
+   "texts": [
+    "B6"
+   ],
+   "onStairs": true
+  },
+  {
+   "keyframe": 93,
+   "level": 0,
+   "caption": "A grey stairwell landing with handrailed stairs going up on the left and down ahead, and a glass-panelled door on the right under a green exit sign.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 96,
+   "level": 0,
+   "caption": "A pale corridor with a glass door on the left, a wall-mounted screen showing a city building, an arrow sign pointing left to yoga, and two metal handrails along the wall.",
+   "texts": [
+    "HYPE YOGA",
+    "Bo"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 97,
+   "level": 0,
+   "caption": "A white corridor with a double glass door ahead, a notice taped on the glass, a handrail on the left wall, and a green exit sign high on the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 98,
+   "level": 0,
+   "caption": "A stairwell landing with stairs going down on the left beside a double handrail, a green emergency exit sign on the wall, and a door on the right.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 100,
+   "level": 0,
+   "caption": "A glass door with a handwritten paper sign reading Praying room, with a white vase behind the glass and another door visible to the left.",
+   "texts": [
+    "Rukous",
+    "Praying room",
+    "Huone varattu vain rukoilulle",
+    "This room is reserved ONLY for prayer"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 102,
+   "level": 0,
+   "caption": "A hand pushing open a white door with a metal handle, revealing a bright room with a tactile floor strip and a white vase of dried grass beyond.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 103,
+   "level": 0,
+   "caption": "A hand pulls open a white door with a metal handle, revealing a light corridor with a white vase of dried pampas grass and tactile dotted strips on the floor.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 105,
+   "level": 0,
+   "caption": "A close view of a glass door with a handwritten paper sign taped to it reading Rukoushuone, Praying room, next to a white wall.",
+   "texts": [
+    "Rukoushuone",
+    "Praying room",
+    "(Huone varattu vain rukoiluun)",
+    "(This room is reserved ONLY for praying)"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 106,
+   "level": 0,
+   "caption": "A close view of a white wall with partial lettering reading \"YPE YOGA\" above a dark line, a bright screen on the right and a metal door handle at the lower right.",
+   "texts": [
+    "YPE YOGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 107,
+   "level": 0,
+   "caption": "A wall-mounted screen showing a turquoise RAVN T\u00d8LK logo above a metal handrail, with the marking B6 on the wall below.",
+   "texts": [
+    "RAVN T\u00d8LK",
+    "B6"
+   ],
+   "onStairs": true
+  },
+  {
+   "keyframe": 108,
+   "level": 0,
+   "caption": "A white corridor with a screen and double handrails on the left wall, the marking B6 painted low on the wall, and a glass door ahead leading to a lit room.",
+   "texts": [
+    "B6"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 109,
+   "level": 0,
+   "caption": "A blurred close-up of a plain white door or wall panel with a door frame edge on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 110,
+   "level": 0,
+   "caption": "A white closed door labelled Hype Yoga with papers taped on it, and a vase of dried pampas grass on the floor to the right.",
+   "texts": [
+    "HYPE YOGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 111,
+   "level": 0,
+   "caption": "A plain grey corridor with a small black shoe rack against the left wall and a closed white door with a card reader on the right, partly labelled \"HY\" above it.",
+   "texts": [
+    "HY"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 112,
+   "level": 0,
+   "caption": "A narrow white corridor with a black shoe rack against the right wall and a glass-panelled door at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 114,
+   "level": 0,
+   "caption": "Glass double doors under a green emergency exit sign, leading to what looks like a stairwell, with a red fire alarm button and fire sign on the wall to the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 115,
+   "level": 0,
+   "caption": "A glass door marked B-PORRASHUONE with a green emergency exit sign above it, leading into a stairwell corridor with handrails on the left.",
+   "texts": [
+    "B-PORRASHUONE",
+    "PE YOGA"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 116,
+   "level": 0,
+   "caption": "A narrow white corridor with black wall-mounted hooks on the left and a white door with a frosted glass panel at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 119,
+   "level": 0,
+   "caption": "A long narrow white corridor with pipes along the ceiling and a white door with a frosted glass panel at the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 121,
+   "level": 0,
+   "caption": "A narrow white service corridor with pipes on the ceiling, a side opening on the left with a red sign, and a white door with a frosted glass panel at the end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 123,
+   "level": 0,
+   "caption": "A narrow white corridor with exposed ducts overhead, a glass-paneled door at the far end, and a green exit sign over a doorway on the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 125,
+   "level": 0,
+   "caption": "A short white corridor ending at a white door with a frosted glass panel, a card reader beside it, and a green exit sign at the upper left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 127,
+   "level": 0,
+   "caption": "A small white hallway with a white-framed glass door on the right and the edge of a doorway on the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 128,
+   "level": 0,
+   "caption": "A close view of a white door labelled C-PORRASHUONE, a stairwell door, with a green emergency exit sign above it and a door closer at the top.",
+   "texts": [
+    "C-PORRASHUONE"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 131,
+   "level": 0,
+   "caption": "Close up of a frosted glass door with reversed lettering reading Hype Yoga, seen from the inside, with a reflection of the person in the glass.",
+   "texts": [
+    "HYPE YOG"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 132,
+   "level": 0,
+   "caption": "A close view of a plain white wall corner with a light switch near the top and a black card reader with a red light lower down.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 133,
+   "level": 0,
+   "caption": "A narrow white corridor with a long plain wall on the left, an open ceiling with exposed ducts, and a small black shelf with a plant near the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 134,
+   "level": 0,
+   "caption": "A long grey service corridor with a fire alarm bell and red fire sign on the right wall, a door frame at the right edge, and a door with long black handles further down the left wall.",
+   "texts": [],
+   "onStairs": false
+  }
+ ],
+ "landmarks": [
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    2.851,
+    8.123,
+    1.117
+   ],
+   "keyframe": 25,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "B-PO"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 25,
+     "box": [
+      0.0,
+      0.0,
+      0.85,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 25,
+     "box": [
+      0.37,
+      0.26,
+      0.75,
+      0.51
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 26,
+     "box": [
+      0.0,
+      0.0,
+      0.62,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 28,
+     "box": [
+      0.0,
+      0.0,
+      0.72,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 32,
+     "box": [
+      0.0,
+      0.15,
+      0.26,
+      0.54
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 33,
+     "box": [
+      0.66,
+      0.37,
+      1.0,
+      0.77
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 35,
+     "box": [
+      0.64,
+      0.33,
+      1.0,
+      0.74
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 92,
+     "box": [
+      0.0,
+      0.0,
+      0.6,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 92,
+     "box": [
+      0.53,
+      0.23,
+      0.91,
+      0.56
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 96,
+     "box": [
+      0.0,
+      0.07,
+      0.17,
+      0.62
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 97,
+     "box": [
+      0.2,
+      0.15,
+      0.99,
+      0.73
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 102,
+     "box": [
+      0.1,
+      0.0,
+      0.8,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 103,
+     "box": [
+      0.15,
+      0.0,
+      0.62,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 23,
+     "box": [
+      0.82,
+      0.24,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 28,
+     "box": [
+      0.09,
+      0.17,
+      0.55,
+      0.44
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 100,
+     "box": [
+      0.03,
+      0.2,
+      0.13,
+      0.74
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 102,
+     "box": [
+      0.03,
+      0.05,
+      0.3,
+      0.56
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 134,
+     "box": [
+      0.12,
+      0.29,
+      0.2,
+      0.48
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "stairs",
+   "label": "Stairs",
+   "position": [
+    2.984,
+    8.274,
+    1.007
+   ],
+   "keyframe": 24,
+   "level": 0,
+   "placeId": "stairs",
+   "signs": [
+    "B-PORRASHUONE",
+    "B6",
+    "B-PORRA",
+    "C-PORRASHUONE"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 24,
+     "box": [
+      0.3,
+      0.08,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 31,
+     "box": [
+      0.0,
+      0.5,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 32,
+     "box": [
+      0.3,
+      0.37,
+      0.68,
+      0.62
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 32,
+     "box": [
+      0.66,
+      0.65,
+      1.0,
+      0.8
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 36,
+     "box": [
+      0.29,
+      0.2,
+      1.0,
+      0.98
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 92,
+     "box": [
+      0.0,
+      0.35,
+      0.2,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 26,
+     "box": [
+      0.24,
+      0.3,
+      0.4,
+      0.75
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 27,
+     "box": [
+      0.88,
+      0.6,
+      1.0,
+      0.92
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 34,
+     "box": [
+      0.15,
+      0.86,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 37,
+     "box": [
+      0.6,
+      0.58,
+      1.0,
+      0.82
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 107,
+     "box": [
+      0.1,
+      0.72,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 114,
+     "box": [
+      0.0,
+      0.3,
+      0.45,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 115,
+     "box": [
+      0.78,
+      0.55,
+      0.9,
+      0.7
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 37,
+     "box": [
+      0.0,
+      0.17,
+      0.42,
+      0.87
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 38,
+     "box": [
+      0.6,
+      0.3,
+      1.0,
+      0.88
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 48,
+     "box": [
+      0.6,
+      0.38,
+      1.0,
+      0.86
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 89,
+     "box": [
+      0.0,
+      0.2,
+      0.47,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 39,
+     "box": [
+      0.3,
+      0.18,
+      0.8,
+      0.66
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 93,
+     "box": [
+      0.0,
+      0.33,
+      0.44,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 93,
+     "box": [
+      0.38,
+      0.42,
+      0.73,
+      0.6
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 98,
+     "box": [
+      0.0,
+      0.72,
+      0.5,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 91,
+     "box": [
+      0.0,
+      0.3,
+      0.15,
+      0.85
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 49,
+     "box": [
+      0.18,
+      0.4,
+      0.62,
+      0.85
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 50,
+     "box": [
+      0.53,
+      0.44,
+      0.9,
+      0.85
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 128,
+     "box": [
+      0.0,
+      0.33,
+      0.68,
+      1.0
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass doors",
+   "position": [
+    7.258,
+    11.483,
+    1.783
+   ],
+   "keyframe": 82,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 47,
+     "box": [
+      0.64,
+      0.41,
+      0.85,
+      0.56
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 52,
+     "box": [
+      0.11,
+      0.38,
+      0.33,
+      0.55
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 54,
+     "box": [
+      0.56,
+      0.39,
+      0.83,
+      0.58
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 80,
+     "box": [
+      0.03,
+      0.42,
+      0.56,
+      0.64
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 82,
+     "box": [
+      0.0,
+      0.44,
+      0.62,
+      0.7
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 83,
+     "box": [
+      0.22,
+      0.42,
+      0.71,
+      0.69
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 85,
+     "box": [
+      0.23,
+      0.37,
+      0.85,
+      0.7
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 87,
+     "box": [
+      0.42,
+      0.33,
+      0.79,
+      0.77
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 51,
+     "box": [
+      0.74,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 78,
+     "box": [
+      0.63,
+      0.37,
+      1.0,
+      0.55
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 134,
+     "box": [
+      0.66,
+      0.08,
+      1.0,
+      0.62
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Lockers",
+   "position": [
+    14.532,
+    10.381,
+    0.492
+   ],
+   "keyframe": 58,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "5",
+    "8",
+    "11",
+    "7",
+    "10",
+    "13",
+    "17"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 58,
+     "box": [
+      0.0,
+      0.37,
+      0.42,
+      0.94
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.0,
+      0.22,
+      0.36,
+      0.88
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.3,
+      0.34,
+      0.66,
+      0.7
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.65,
+      0.26,
+      0.95,
+      0.6
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.37,
+      0.68,
+      0.66,
+      0.92
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.64,
+      0.58,
+      0.88,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.86,
+      0.52,
+      1.0,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 73,
+     "box": [
+      0.67,
+      0.55,
+      0.9,
+      0.83
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    8.437,
+    3.805,
+    1.354
+   ],
+   "keyframe": 4,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "OGA",
+    "HYPE YOGA"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 2,
+     "box": [
+      0.66,
+      0.12,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 4,
+     "box": [
+      0.0,
+      0.05,
+      0.55,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 6,
+     "box": [
+      0.42,
+      0.1,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 3,
+     "box": [
+      0.22,
+      0.12,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 10,
+     "box": [
+      0.06,
+      0.41,
+      0.12,
+      0.6
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 12,
+     "box": [
+      0.29,
+      0.41,
+      0.33,
+      0.62
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 14,
+     "box": [
+      0.27,
+      0.41,
+      0.31,
+      0.66
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    3.974,
+    11.032,
+    0.959
+   ],
+   "keyframe": 39,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 36,
+     "box": [
+      0.0,
+      0.23,
+      0.19,
+      0.78
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 38,
+     "box": [
+      0.0,
+      0.12,
+      0.5,
+      0.86
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 39,
+     "box": [
+      0.0,
+      0.12,
+      0.8,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 44,
+     "box": [
+      0.0,
+      0.3,
+      0.17,
+      0.88
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 48,
+     "box": [
+      0.5,
+      0.12,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 89,
+     "box": [
+      0.66,
+      0.24,
+      1.0,
+      0.95
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 108,
+     "box": [
+      0.53,
+      0.36,
+      0.92,
+      0.72
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "cloakroom",
+   "label": "Lockers",
+   "position": [
+    14.121,
+    10.42,
+    0.798
+   ],
+   "keyframe": 71,
+   "level": 0,
+   "placeId": "lockers",
+   "signs": [
+    "3 6 5",
+    "12 15 18 11 14 17 13 16",
+    "18 17 16"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 56,
+     "box": [
+      0.34,
+      0.4,
+      0.59,
+      0.77
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 60,
+     "box": [
+      0.0,
+      0.36,
+      0.37,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 62,
+     "box": [
+      0.0,
+      0.35,
+      0.27,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 67,
+     "box": [
+      0.0,
+      0.13,
+      0.94,
+      0.97
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 69,
+     "box": [
+      0.0,
+      0.16,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.98
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 73,
+     "box": [
+      0.0,
+      0.2,
+      0.91,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.0,
+      0.32,
+      0.15,
+      1.0
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "label": "Information notice",
+   "position": [
+    16.556,
+    6.549,
+    0.999
+   ],
+   "keyframe": 75,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 75,
+     "box": [
+      0.08,
+      0.39,
+      0.37,
+      0.61
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 56,
+     "box": [
+      0.9,
+      0.42,
+      1.0,
+      0.5
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 58,
+     "box": [
+      0.77,
+      0.41,
+      0.9,
+      0.51
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 60,
+     "box": [
+      0.8,
+      0.41,
+      0.95,
+      0.52
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 62,
+     "box": [
+      0.84,
+      0.38,
+      1.0,
+      0.52
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.94,
+      0.37,
+      1.0,
+      0.53
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 66,
+     "box": [
+      0.91,
+      0.34,
+      1.0,
+      0.55
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    12.672,
+    8.017,
+    1.475
+   ],
+   "keyframe": 127,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "HYPE YOG"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 116,
+     "box": [
+      0.72,
+      0.64,
+      0.83,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 119,
+     "box": [
+      0.42,
+      0.46,
+      0.61,
+      0.65
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 121,
+     "box": [
+      0.33,
+      0.43,
+      0.56,
+      0.66
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 123,
+     "box": [
+      0.3,
+      0.42,
+      0.58,
+      0.7
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 125,
+     "box": [
+      0.29,
+      0.39,
+      0.6,
+      0.76
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 127,
+     "box": [
+      0.5,
+      0.37,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 131,
+     "box": [
+      0.0,
+      0.07,
+      0.88,
+      1.0
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "seating",
+   "label": "Purple bench",
+   "position": [
+    8.147,
+    12.604,
+    1.086
+   ],
+   "keyframe": 52,
+   "level": 0,
+   "placeId": "purple-bench",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 47,
+     "box": [
+      0.82,
+      0.56,
+      0.93,
+      0.71
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 52,
+     "box": [
+      0.37,
+      0.56,
+      0.53,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 80,
+     "box": [
+      0.53,
+      0.53,
+      0.76,
+      0.74
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 82,
+     "box": [
+      0.54,
+      0.59,
+      0.88,
+      0.86
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 83,
+     "box": [
+      0.67,
+      0.6,
+      1.0,
+      0.95
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "label": "HYPE MOVE",
+   "position": [
+    16.85,
+    7.92,
+    0.409
+   ],
+   "keyframe": 74,
+   "level": 0,
+   "placeId": "hype-move",
+   "signs": [
+    "HYPE MOVE"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 60,
+     "box": [
+      0.37,
+      0.38,
+      0.78,
+      0.69
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 62,
+     "box": [
+      0.3,
+      0.36,
+      0.8,
+      0.72
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.31,
+      0.33,
+      0.87,
+      0.77
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 66,
+     "box": [
+      0.15,
+      0.29,
+      0.84,
+      0.84
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 74,
+     "box": [
+      0.3,
+      0.3,
+      1.0,
+      0.93
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 58,
+     "box": [
+      0.37,
+      0.39,
+      0.75,
+      0.66
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "room",
+   "label": "Rukoushuone / Praying room",
+   "position": [
+    3.11,
+    8.246,
+    1.355
+   ],
+   "keyframe": 100,
+   "level": 0,
+   "placeId": "rukoushuone-praying-room",
+   "signs": [
+    "Rukous... Praying room. Huone varattu vain rukoilulle. This room is reserved ONLY for prayer",
+    "RRASHUONE",
+    "B6",
+    "Rukoushuone Praying room (Huone varattu vain rukoiluun) (This room is reserved ONLY for praying) no reservations",
+    "YPE YOGA",
+    "HYPE YOGA"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 100,
+     "box": [
+      0.35,
+      0.08,
+      1.0,
+      0.98
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 27,
+     "box": [
+      0.0,
+      0.34,
+      0.97,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 91,
+     "box": [
+      0.72,
+      0.35,
+      1.0,
+      0.85
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 105,
+     "box": [
+      0.0,
+      0.0,
+      0.75,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 106,
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 110,
+     "box": [
+      0.0,
+      0.16,
+      0.6,
+      0.85
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "label": "C-porrashuone",
+   "position": [
+    7.314,
+    4.802,
+    1.384
+   ],
+   "keyframe": 1,
+   "level": 0,
+   "placeId": "c-porrashuone",
+   "signs": [
+    "C-PORRASHUONE"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 1,
+     "box": [
+      0.2,
+      0.36,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 14,
+     "box": [
+      0.63,
+      0.43,
+      0.69,
+      0.67
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 16,
+     "box": [
+      0.66,
+      0.41,
+      0.76,
+      0.7
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 18,
+     "box": [
+      0.6,
+      0.38,
+      0.74,
+      0.73
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 12,
+     "box": [
+      0.6,
+      0.42,
+      0.64,
+      0.65
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 93,
+     "box": [
+      0.83,
+      0.26,
+      1.0,
+      0.61
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 98,
+     "box": [
+      0.88,
+      0.1,
+      1.0,
+      0.78
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "label": "B-porrashuone",
+   "position": [
+    2.344,
+    7.642,
+    1.336
+   ],
+   "keyframe": 115,
+   "level": 0,
+   "placeId": "b-porrashuone",
+   "signs": [
+    "B-PORRASHUONE"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 115,
+     "box": [
+      0.0,
+      0.3,
+      0.97,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 19,
+     "box": [
+      0.63,
+      0.37,
+      0.77,
+      0.81
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 23,
+     "box": [
+      0.92,
+      0.0,
+      1.0,
+      0.07
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 27,
+     "box": [
+      0.0,
+      0.34,
+      0.97,
+      1.0
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "label": "Emergency exit",
+   "position": [
+    10.753,
+    8.478,
+    1.354
+   ],
+   "keyframe": 128,
+   "level": 0,
+   "placeId": "emergency-exit",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 128,
+     "box": [
+      0.0,
+      0.33,
+      0.68,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 119,
+     "box": [
+      0.31,
+      0.41,
+      0.38,
+      0.7
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 123,
+     "box": [
+      0.12,
+      0.38,
+      0.2,
+      0.78
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 125,
+     "box": [
+      0.0,
+      0.35,
+      0.07,
+      0.92
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Orange lockers",
+   "position": [
+    8.358,
+    13.026,
+    0.856
+   ],
+   "keyframe": 54,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 47,
+     "box": [
+      0.52,
+      0.42,
+      0.66,
+      0.61
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 54,
+     "box": [
+      0.0,
+      0.39,
+      0.2,
+      0.43
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 54,
+     "box": [
+      0.06,
+      0.6,
+      0.34,
+      0.85
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Stairwell door",
+   "position": [
+    14.942,
+    9.714,
+    0.955
+   ],
+   "keyframe": 50,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "HYPE MOVE"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 50,
+     "box": [
+      0.38,
+      0.14,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 56,
+     "box": [
+      0.6,
+      0.4,
+      0.86,
+      0.62
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 127,
+     "box": [
+      0.0,
+      0.3,
+      0.1,
+      1.0
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    5.145,
+    7.94,
+    1.523
+   ],
+   "keyframe": 112,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "HY"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 91,
+     "box": [
+      0.15,
+      0.0,
+      0.7,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 112,
+     "box": [
+      0.14,
+      0.34,
+      0.28,
+      0.5
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 111,
+     "box": [
+      0.74,
+      0.13,
+      1.0,
+      0.89
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Shoe rack",
+   "position": [
+    5.946,
+    8.09,
+    1.506
+   ],
+   "keyframe": 112,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 112,
+     "box": [
+      0.63,
+      0.55,
+      0.95,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 112,
+     "box": [
+      0.08,
+      0.34,
+      0.13,
+      0.42
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 116,
+     "box": [
+      0.21,
+      0.58,
+      0.43,
+      0.9
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    10.315,
+    7.634,
+    0.968
+   ],
+   "keyframe": 8,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 8,
+     "box": [
+      0.83,
+      0.17,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 121,
+     "box": [
+      0.2,
+      0.4,
+      0.29,
+      0.7
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    5.078,
+    4.468,
+    1.332
+   ],
+   "keyframe": 18,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 18,
+     "box": [
+      0.0,
+      0.34,
+      0.07,
+      0.78
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 0,
+     "box": [
+      0.17,
+      0.37,
+      0.25,
+      0.56
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "cloakroom",
+   "label": "Coat hooks",
+   "position": [
+    8.453,
+    13.173,
+    1.126
+   ],
+   "keyframe": 54,
+   "level": 0,
+   "placeId": "coat-hooks",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 47,
+     "box": [
+      0.13,
+      0.43,
+      0.4,
+      0.45
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 54,
+     "box": [
+      0.39,
+      0.39,
+      0.58,
+      0.68
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Stairwell door",
+   "position": [
+    16.823,
+    7.7,
+    0.662
+   ],
+   "keyframe": 49,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 49,
+     "box": [
+      0.05,
+      0.14,
+      0.97,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 72,
+     "box": [
+      0.0,
+      0.0,
+      0.6,
+      0.55
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    14.743,
+    5.897,
+    -0.198
+   ],
+   "keyframe": 76,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 75,
+     "box": [
+      0.76,
+      0.31,
+      1.0,
+      0.88
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 76,
+     "box": [
+      0.0,
+      0.28,
+      0.85,
+      0.97
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Fire hose cabinet",
+   "position": [
+    13.13,
+    7.901,
+    1.638
+   ],
+   "keyframe": 77,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 77,
+     "box": [
+      0.07,
+      0.18,
+      0.9,
+      0.94
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 58,
+     "box": [
+      0.94,
+      0.21,
+      1.0,
+      0.32
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "label": "Ravn Tolk screen",
+   "position": [
+    2.925,
+    9.973,
+    0.788
+   ],
+   "keyframe": 107,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "RAVN T\u00d8LK",
+    "B6"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 107,
+     "box": [
+      0.02,
+      0.13,
+      0.97,
+      0.69
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 108,
+     "box": [
+      0.03,
+      0.81,
+      0.23,
+      1.0
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Fire extinguisher sign",
+   "position": [
+    3.518,
+    7.07,
+    1.781
+   ],
+   "keyframe": 26,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 19,
+     "box": [
+      0.84,
+      0.27,
+      0.9,
+      0.34
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 26,
+     "box": [
+      0.94,
+      0.26,
+      1.0,
+      0.34
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "label": "Emergency exit",
+   "position": [
+    4.869,
+    9.214,
+    2.405
+   ],
+   "keyframe": 114,
+   "level": 0,
+   "placeId": "emergency-exit-2",
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 89,
+     "box": [
+      0.0,
+      0.0,
+      0.18,
+      0.14
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 114,
+     "box": [
+      0.0,
+      0.27,
+      0.6,
+      1.0
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": [
+    2.413,
+    5.079,
+    1.158
+   ],
+   "keyframe": 16,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 16,
+     "box": [
+      0.21,
+      0.36,
+      0.29,
+      0.68
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Shoe racks",
+   "position": [
+    5.537,
+    4.258,
+    0.393
+   ],
+   "keyframe": 16,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 16,
+     "box": [
+      0.12,
+      0.69,
+      0.38,
+      1.0
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "seating",
+   "label": "Massage chair",
+   "position": [
+    4.896,
+    13.774,
+    0.476
+   ],
+   "keyframe": 46,
+   "level": 0,
+   "placeId": "massage-chair",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 46,
+     "box": [
+      0.38,
+      0.53,
+      0.93,
+      0.93
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Lockers",
+   "position": [
+    11.107,
+    11.727,
+    -0.043
+   ],
+   "keyframe": 52,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 52,
+     "box": [
+      0.0,
+      0.37,
+      0.12,
+      0.63
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "seating",
+   "label": "Bench",
+   "position": [
+    11.742,
+    9.165,
+    0.023
+   ],
+   "keyframe": 78,
+   "level": 0,
+   "placeId": "bench",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 78,
+     "box": [
+      0.08,
+      0.65,
+      0.69,
+      1.0
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Fire alarm call point",
+   "position": [
+    5.655,
+    8.823,
+    1.564
+   ],
+   "keyframe": 114,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 114,
+     "box": [
+      0.79,
+      0.53,
+      0.86,
+      0.58
+     ],
+     "confidence": "sure"
+    }
+   ]
+  }
+ ]
+}

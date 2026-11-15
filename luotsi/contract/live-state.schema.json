@@ -1,0 +1,116 @@
+{
+  "dialect": "draft-2020-12",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "card": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "type": "string"
+              },
+              "icon": {
+                "type": "string",
+                "enum": ["arrow_up", "arrow_left", "arrow_right", "turn_around", "check", "reroute"]
+              },
+              "image": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "meta": {
+                "type": "string"
+              }
+            },
+            "required": ["heading", "icon", "image", "meta"],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "destination": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "fix": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "heading": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "description": "Wearer heading on the floor plane, radians counter-clockwise from +x, or null to use the keyframe heading"
+              },
+              "keyframe": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991,
+                "description": "The keyframe nearest to the wearer"
+              },
+              "mapId": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "similarity": {
+                "type": "number",
+                "description": "Cosine similarity of the match, 0 to 1"
+              },
+              "t": {
+                "type": "number",
+                "description": "Unix time of the frame, in seconds"
+              }
+            },
+            "required": ["heading", "keyframe", "mapId", "similarity", "t"],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "mode": {
+        "type": "string",
+        "enum": ["sighted", "assist"]
+      },
+      "route": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991,
+          "description": "Keyframe index, 0 to keyframes.length - 1, in walk order"
+        },
+        "description": "Keyframes from the wearer to the destination, empty when not guiding"
+      },
+      "updatedAt": {
+        "type": "number"
+      }
+    },
+    "required": ["card", "destination", "fix", "mode", "route", "updatedAt"],
+    "additionalProperties": false
+  },
+  "definitions": {}
+}

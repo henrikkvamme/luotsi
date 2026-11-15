@@ -1,0 +1,1186 @@
+{
+ "version": 1,
+ "mapId": "corridor",
+ "spotter": "claude-opus-5-5",
+ "keyframesRead": 43,
+ "proposedPlaceIds": [
+  "stairs",
+  "accessible-toilet",
+  "emergency-exit",
+  "lift"
+ ],
+ "levels": [
+  {
+   "index": 0,
+   "name": "level 1",
+   "height": 1.4865,
+   "keyframes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "keyframe": 0,
+   "level": 0,
+   "caption": "A dim stairwell going down, with a metal handrail along the grey wall on the right and steps directly ahead.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 1,
+   "level": 0,
+   "caption": "A dim stairwell with a grey wall and a metal handrail running down alongside steps descending at the lower left; the wearer holds a phone.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 2,
+   "level": 0,
+   "caption": "A blurred close view of a grey wall or panel on the left with metal chair legs in the foreground and a pale corridor floor to the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 3,
+   "level": 0,
+   "caption": "A bright white room with a glossy grey floor and an open glass double door leading to another white room ahead.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 5,
+   "level": 0,
+   "caption": "An open glass door with a metal frame leads into a bright grey corridor, with a wheelchair accessibility sign on the wall to the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 7,
+   "level": 0,
+   "caption": "A pale corridor seen through an open glass door, with a wheelchair symbol on the wall and a dark-framed glass door ahead on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 9,
+   "level": 0,
+   "caption": "A grey wall with a wheelchair accessibility sign beside a glass door with a dark frame and a diamond pattern; the camera wearer is reflected in the glass.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 11,
+   "level": 0,
+   "caption": "A grey corridor with exposed ducts on the ceiling, a white recycling bin unit against the right wall, and an open glass door on the left with a plant beside it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 12,
+   "level": 0,
+   "caption": "A wide corridor with a light tiled floor, a row of dark grey doors along the white wall on the left, a black bag against the wall, and people walking further ahead.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 13,
+   "level": 0,
+   "caption": "A plain service corridor with round wall lights, where metal food trolleys and black rubbish bags stand along the right wall and narrow the way.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 15,
+   "level": 0,
+   "caption": "A long white service corridor with ventilation ducts on the ceiling, round wall lights on the right, a metal roll cage cart on the right, and a corner at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 17,
+   "level": 0,
+   "caption": "A bare white service corridor with dark ducts along the ceiling, round wall lights on the right, a door on the left and a green exit sign at the far end where the corridor turns.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 19,
+   "level": 0,
+   "caption": "A plain white basement corridor with black pipes along the ceiling, round wall lights on the right, a glass door on the left, and a green exit sign ahead where the corridor turns.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 21,
+   "level": 0,
+   "caption": "A plain white basement corridor with exposed ducts on the ceiling, glass doors on the left, and a green exit sign ahead where the corridor turns left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 23,
+   "level": 0,
+   "caption": "A plain service corridor with exposed ducts on the ceiling, round wall lights, a green exit sign on a pillar ahead, and wooden boards leaning against the far wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 25,
+   "level": 0,
+   "caption": "A bare basement service corridor with ducts on the ceiling, a green exit sign on a pillar pointing left, a STAFF ONLY note on the left wall, and cardboard tubes leaning against the right wall.",
+   "texts": [
+    "STAFF ONLY"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 27,
+   "level": 0,
+   "caption": "A plain corridor corner with grey walls and exposed ductwork overhead, a green emergency exit sign pointing left on a pillar, and cardboard tubes leaning against the wall on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 29,
+   "level": 0,
+   "caption": "A plain grey corridor with round wall lights, a white radiator on the left wall under a Staff Only sign, and a green exit sign at the top right.",
+   "texts": [
+    "STAFF ONLY"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 31,
+   "level": 0,
+   "caption": "A plain grey corridor with round wall lights, a radiator on the right with a drink can on it, and a metal lift door at the far left end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 33,
+   "level": 0,
+   "caption": "A plain grey wall with a tiled floor, and at the far left edge a metal door frame with call buttons that looks like a lift.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 34,
+   "level": 0,
+   "caption": "A plain grey wall with a white radiator in the lower right corner and a pink drink can standing on it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 35,
+   "level": 0,
+   "caption": "A grey wall with a handwritten STAFF ONLY paper sign above a white radiator, with a pink drink can on the radiator's left end.",
+   "texts": [
+    "STAFF ONLY"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 36,
+   "level": 0,
+   "caption": "An empty light-grey room or corridor with a tiled floor, white pipes running down a wall on the left, and a round ceiling light on the far wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 41,
+   "level": 0,
+   "caption": "A plain white corridor with round wall lights along the left wall, exposed ducts and pipes overhead, and a light tiled floor stretching ahead.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 43,
+   "level": 0,
+   "caption": "A long grey service corridor with round wall lights on the left, pipes along the ceiling, and a wheeled cart with boxes partly blocking the way ahead.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 45,
+   "level": 0,
+   "caption": "A plain grey corridor with a fire alarm sign and a lit green emergency exit sign on the wall beside a door frame on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 47,
+   "level": 0,
+   "caption": "A plain grey service corridor with exposed ducts overhead, a long white wall on the right, metal storage racks on the left, and the corridor turning at the far end.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 49,
+   "level": 0,
+   "caption": "A plain grey service corridor with exposed ducts overhead, metal carts loaded with boxes and equipment along the left wall, and a white wall on the right leading to a dead end ahead.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 51,
+   "level": 0,
+   "caption": "A plain grey service corridor with exposed ventilation ducts overhead, metal roll cages and a black bag on the left, and a wheelchair symbol sign on the far right wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 53,
+   "level": 0,
+   "caption": "A plain basement corridor with exposed ventilation ducts overhead, a white recycling bin unit against the far wall, a black garbage bag and metal shelf on the left, and a wheelchair symbol sign on the right wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 56,
+   "level": 0,
+   "caption": "A plain grey-white room with exposed ducts and pipes on the ceiling, a white recycling bin station against the back wall and a small bin on the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 58,
+   "level": 0,
+   "caption": "A plain grey corridor with exposed ducts on the ceiling, a white recycling station against the wall and a small bin on the left.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 59,
+   "level": 0,
+   "caption": "A pale grey corridor with a wheelchair symbol sign on the wall beside a dark-framed glass door on the right, likely an accessible toilet.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 60,
+   "level": 0,
+   "caption": "A basement corridor with exposed ceiling pipes and a large dark-framed glass double door on the left, with a room containing shelves visible through it.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 61,
+   "level": 0,
+   "caption": "A plain basement corridor with exposed ducts overhead, a dark grey cleaning room door straight ahead and glass sliding doors on the right.",
+   "texts": [
+    "SIIVOUS"
+   ],
+   "onStairs": false
+  },
+  {
+   "keyframe": 62,
+   "level": 0,
+   "caption": "An open glass door leading into a stairwell landing with metal handrails and stairs going up on the right.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 64,
+   "level": 0,
+   "caption": "A stairwell landing with a grey staircase going up ahead, metal handrails on both sides, and an open glass door on the right.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 66,
+   "level": 0,
+   "caption": "A grey stairwell landing with metal handrails, a flight of stairs going down on the left and a flight going up on the right.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 67,
+   "level": 0,
+   "caption": "A stairwell with a wide grey staircase going up ahead, metal handrails on both sides, and a white pillar on the left beside stairs going down.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 69,
+   "level": 0,
+   "caption": "A grey stairwell with a metal handrail running diagonally across the steps, which go down in front of the camera.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 70,
+   "level": 0,
+   "caption": "Inside a white stairwell with a bright ceiling light, double metal handrails along the wall and a metal railing in the lower left.",
+   "texts": [],
+   "onStairs": true
+  },
+  {
+   "keyframe": 71,
+   "level": 0,
+   "caption": "A grey corridor with an open glass door swinging toward the camera, leading into a bright white hallway; metal handrails on the left wall.",
+   "texts": [],
+   "onStairs": false
+  },
+  {
+   "keyframe": 72,
+   "level": 0,
+   "caption": "A pale corridor with an open glass door in front, a wheelchair sign on the left wall beside a dark-framed door, and glass doors with a zigzag pattern leading to a stairwell area behind.",
+   "texts": [
+    "E-PORRAS"
+   ],
+   "onStairs": false
+  }
+ ],
+ "landmarks": [
+  {
+   "kind": "stairs",
+   "label": "Stairs",
+   "position": [
+    10.635,
+    3.598,
+    0.671
+   ],
+   "keyframe": 69,
+   "level": 0,
+   "placeId": "stairs",
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 0,
+     "box": [
+      0.0,
+      0.58,
+      0.75,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 1,
+     "box": [
+      0.0,
+      0.62,
+      0.75,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 62,
+     "box": [
+      0.72,
+      0.4,
+      0.97,
+      0.6
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.2,
+      0.14,
+      0.72,
+      0.66
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 66,
+     "box": [
+      0.0,
+      0.43,
+      0.64,
+      0.73
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 66,
+     "box": [
+      0.73,
+      0.4,
+      1.0,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 67,
+     "box": [
+      0.35,
+      0.22,
+      1.0,
+      0.95
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 69,
+     "box": [
+      0.0,
+      0.35,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.0,
+      0.52,
+      0.13,
+      0.64
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 67,
+     "box": [
+      0.0,
+      0.58,
+      0.2,
+      0.92
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    13.231,
+    5.246,
+    0.875
+   ],
+   "keyframe": 5,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "E-PORRAS"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 3,
+     "box": [
+      0.13,
+      0.27,
+      0.65,
+      0.7
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 5,
+     "box": [
+      0.15,
+      0.21,
+      1.0,
+      0.95
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 7,
+     "box": [
+      0.62,
+      0.26,
+      0.83,
+      0.71
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 61,
+     "box": [
+      0.72,
+      0.22,
+      1.0,
+      0.86
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 62,
+     "box": [
+      0.0,
+      0.2,
+      0.34,
+      0.82
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 64,
+     "box": [
+      0.7,
+      0.06,
+      1.0,
+      1.0
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 71,
+     "box": [
+      0.34,
+      0.26,
+      1.0,
+      0.98
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 72,
+     "box": [
+      0.13,
+      0.27,
+      1.0,
+      0.96
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 72,
+     "box": [
+      0.44,
+      0.3,
+      0.99,
+      0.66
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "sign",
+   "label": "Staff only",
+   "position": [
+    1.844,
+    5.697,
+    2.105
+   ],
+   "keyframe": 35,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "STAFF ONLY"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 25,
+     "box": [
+      0.31,
+      0.3,
+      0.4,
+      0.33
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 27,
+     "box": [
+      0.1,
+      0.24,
+      0.22,
+      0.28
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 29,
+     "box": [
+      0.53,
+      0.37,
+      0.64,
+      0.43
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 35,
+     "box": [
+      0.2,
+      0.09,
+      0.53,
+      0.3
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 23,
+     "box": [
+      0.3,
+      0.35,
+      0.38,
+      0.38
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 29,
+     "box": [
+      0.93,
+      0.03,
+      1.0,
+      0.1
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Metal trolleys",
+   "position": [
+    9.871,
+    7.883,
+    0.539
+   ],
+   "keyframe": 13,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 13,
+     "box": [
+      0.08,
+      0.16,
+      0.74,
+      0.6
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 13,
+     "box": [
+      0.42,
+      0.48,
+      1.0,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 47,
+     "box": [
+      0.0,
+      0.42,
+      0.09,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 49,
+     "box": [
+      0.0,
+      0.42,
+      0.36,
+      0.92
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 43,
+     "box": [
+      0.41,
+      0.38,
+      0.61,
+      0.58
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "toilet",
+   "label": "Accessible toilet",
+   "position": [
+    15.43,
+    6.421,
+    0.938
+   ],
+   "keyframe": 9,
+   "level": 0,
+   "placeId": "accessible-toilet",
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 9,
+     "box": [
+      0.42,
+      0.25,
+      1.0,
+      0.88
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 51,
+     "box": [
+      0.66,
+      0.44,
+      0.76,
+      0.64
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 53,
+     "box": [
+      0.76,
+      0.42,
+      0.86,
+      0.64
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 59,
+     "box": [
+      0.69,
+      0.28,
+      1.0,
+      0.76
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 72,
+     "box": [
+      0.24,
+      0.32,
+      0.38,
+      0.65
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 5,
+     "box": [
+      0.94,
+      0.33,
+      1.0,
+      0.62
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 7,
+     "box": [
+      0.17,
+      0.3,
+      0.36,
+      0.67
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Recycling bins",
+   "position": [
+    14.311,
+    8.747,
+    0.271
+   ],
+   "keyframe": 58,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 11,
+     "box": [
+      0.41,
+      0.52,
+      0.73,
+      0.71
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 53,
+     "box": [
+      0.15,
+      0.56,
+      0.39,
+      0.66
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 56,
+     "box": [
+      0.26,
+      0.51,
+      0.56,
+      0.64
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 58,
+     "box": [
+      0.39,
+      0.53,
+      0.8,
+      0.72
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    6.344,
+    5.775,
+    1.063
+   ],
+   "keyframe": 21,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 19,
+     "box": [
+      0.13,
+      0.42,
+      0.22,
+      0.75
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 21,
+     "box": [
+      0.0,
+      0.4,
+      0.2,
+      0.78
+     ],
+     "confidence": "sure"
+    },
+    {
+     "keyframe": 15,
+     "box": [
+      0.34,
+      0.34,
+      0.38,
+      0.52
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 17,
+     "box": [
+      0.26,
+      0.4,
+      0.34,
+      0.62
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "exit",
+   "label": "Emergency exit",
+   "position": [
+    1.839,
+    5.792,
+    1.207
+   ],
+   "keyframe": 15,
+   "level": 0,
+   "placeId": "emergency-exit",
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 15,
+     "box": [
+      0.4,
+      0.33,
+      0.68,
+      0.5
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 17,
+     "box": [
+      0.36,
+      0.4,
+      0.47,
+      0.59
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 19,
+     "box": [
+      0.3,
+      0.4,
+      0.43,
+      0.61
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 21,
+     "box": [
+      0.38,
+      0.38,
+      0.47,
+      0.62
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Door",
+   "position": null,
+   "keyframe": 12,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 12,
+     "box": [
+      0.37,
+      0.0,
+      0.52,
+      0.36
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 12,
+     "box": [
+      0.55,
+      0.0,
+      0.65,
+      0.27
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 12,
+     "box": [
+      0.66,
+      0.03,
+      0.72,
+      0.24
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "lift",
+   "label": "Lift",
+   "position": null,
+   "keyframe": 33,
+   "level": 0,
+   "placeId": "lift",
+   "signs": [],
+   "sure": false,
+   "seen": [
+    {
+     "keyframe": 31,
+     "box": [
+      0.0,
+      0.26,
+      0.13,
+      0.64
+     ],
+     "confidence": "unsure"
+    },
+    {
+     "keyframe": 33,
+     "box": [
+      0.0,
+      0.1,
+      0.15,
+      0.64
+     ],
+     "confidence": "unsure"
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "label": "Fire alarm call point",
+   "position": [
+    5.789,
+    5.616,
+    1.436
+   ],
+   "keyframe": 45,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 45,
+     "box": [
+      0.52,
+      0.32,
+      0.57,
+      0.37
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Glass door",
+   "position": [
+    15.625,
+    5.347,
+    0.558
+   ],
+   "keyframe": 60,
+   "level": 0,
+   "placeId": null,
+   "signs": [],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 60,
+     "box": [
+      0.0,
+      0.28,
+      0.71,
+      0.86
+     ],
+     "confidence": "sure"
+    }
+   ]
+  },
+  {
+   "kind": "door",
+   "label": "Siivous",
+   "position": [
+    14.362,
+    2.847,
+    1.237
+   ],
+   "keyframe": 61,
+   "level": 0,
+   "placeId": null,
+   "signs": [
+    "SIIVOUS"
+   ],
+   "sure": true,
+   "seen": [
+    {
+     "keyframe": 61,
+     "box": [
+      0.18,
+      0.27,
+      0.52,
+      0.62
+     ],
+     "confidence": "sure"
+    }
+   ]
+  }
+ ]
+}

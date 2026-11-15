@@ -1,0 +1,331 @@
+{
+  "dialect": "draft-2020-12",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "bounds": {
+        "type": "object",
+        "properties": {
+          "max": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              },
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              },
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              }
+            ],
+            "maxItems": 3,
+            "minItems": 3,
+            "description": "x, y on the floor plane, z up, floor at z = 0, in metres"
+          },
+          "min": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              },
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              },
+              {
+                "type": "number",
+                "description": "Metres in the floor frame"
+              }
+            ],
+            "maxItems": 3,
+            "minItems": 3,
+            "description": "x, y on the floor plane, z up, floor at z = 0, in metres"
+          }
+        },
+        "required": ["max", "min"],
+        "additionalProperties": false
+      },
+      "cloud": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "points": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": ["file"],
+            "additionalProperties": false,
+            "description": "Contract version 1: a PLY point cloud. Version 2 maps use geometry"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "geometry": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "file": {
+                "type": "string",
+                "description": "The reconstruction, relative to map.json: a mesh or a point cloud. Binary glTF (.glb, y up as glTF says, COLOR_0 vertex colours, optional _KEYFRAME vertex attribute) or PLY (ASCII or binary, z up, optional faces, colour as red/green/blue or Gaussian splat f_dc_0..2, optional opacity and keyframe)"
+              },
+              "transform": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 16,
+                    "maxItems": 16,
+                    "description": "Row-major 4x4 matrix from the file's coordinates (after the glTF y-up turn) to the floor frame. Leave it out when the file is already in the floor frame"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": ["file"],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "createdAt": {
+        "type": "string",
+        "description": "ISO 8601 time the map was built"
+      },
+      "edges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Keyframe index, 0 to keyframes.length - 1, in walk order"
+            },
+            "kind": {
+              "type": "string",
+              "enum": ["walk", "crossing", "manual"],
+              "description": "walk: consecutive keyframes. crossing: two parts of the walk that pass close to each other. manual: added by hand, such as stairs or a lift"
+            },
+            "metres": {
+              "type": "number",
+              "minimum": 0
+            },
+            "to": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Keyframe index, 0 to keyframes.length - 1, in walk order"
+            }
+          },
+          "required": ["from", "kind", "metres", "to"],
+          "additionalProperties": false
+        }
+      },
+      "hazards": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "hazard": {
+              "type": "string",
+              "enum": ["stairs", "door", "step", "narrow passage"]
+            },
+            "keyframe": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Keyframe index, 0 to keyframes.length - 1, in walk order"
+            }
+          },
+          "required": ["hazard", "keyframe"],
+          "additionalProperties": false
+        }
+      },
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "keyframes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "heading": {
+              "type": "number",
+              "description": "Direction the camera faces on the floor plane, radians, counter-clockwise from +x"
+            },
+            "id": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "description": "Keyframe index, 0 to keyframes.length - 1, in walk order"
+            },
+            "image": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Path of the keyframe JPEG, relative to map.json, such as keyframes/0007.jpg, or null when no frame was saved"
+            },
+            "position": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "description": "Metres in the floor frame"
+                },
+                {
+                  "type": "number",
+                  "description": "Metres in the floor frame"
+                },
+                {
+                  "type": "number",
+                  "description": "Metres in the floor frame"
+                }
+              ],
+              "maxItems": 3,
+              "minItems": 3,
+              "description": "x, y on the floor plane, z up, floor at z = 0, in metres"
+            },
+            "rotation": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "maxItems": 4,
+              "minItems": 4,
+              "description": "qx, qy, qz, qw: rotation from the camera frame (OpenCV: x right, y down, z forward) to the floor frame"
+            },
+            "t": {
+              "type": "number",
+              "description": "Seconds since the start of the mapping walk"
+            }
+          },
+          "required": ["heading", "id", "image", "position", "rotation", "t"],
+          "additionalProperties": false
+        },
+        "minItems": 2
+      },
+      "name": {
+        "type": "string"
+      },
+      "places": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "hazards": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["stairs", "door", "step", "narrow passage"]
+              }
+            },
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "keyframe": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "description": "The keyframe where a visitor arrives"
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 40,
+              "description": "The name a visitor would use, shown as a destination button"
+            },
+            "signs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": ["hazards", "id", "keyframe", "label", "signs"],
+          "additionalProperties": false
+        }
+      },
+      "source": {
+        "type": "object",
+        "properties": {
+          "device": {
+            "type": "string",
+            "description": "Camera that recorded the walk"
+          },
+          "reconstruction": {
+            "type": "string",
+            "description": "Method that made the poses, such as mast3r-slam or stub"
+          },
+          "walk": {
+            "type": "string",
+            "description": "Name of the recorded walk"
+          }
+        },
+        "required": ["device", "reconstruction", "walk"],
+        "additionalProperties": false
+      },
+      "version": {
+        "type": "number",
+        "enum": [1, 2]
+      }
+    },
+    "required": [
+      "bounds",
+      "createdAt",
+      "edges",
+      "hazards",
+      "id",
+      "keyframes",
+      "name",
+      "places",
+      "source",
+      "version"
+    ],
+    "additionalProperties": false
+  },
+  "definitions": {}
+}

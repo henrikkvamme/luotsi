@@ -1,0 +1,1901 @@
+{
+  "version": 1,
+  "id": "corridor",
+  "name": "Venue corridor",
+  "createdAt": "2026-11-14T15:53:04.670012Z",
+  "source": {
+    "device": "Ray-Ban Meta Gen 2",
+    "reconstruction": "da3-streaming",
+    "walk": "corridor-both"
+  },
+  "bounds": {
+    "min": [
+      1.2168381555012064,
+      2.0,
+      -0.34993795221553986
+    ],
+    "max": [
+      15.820040617859537,
+      9.526662393384205,
+      3.3394122245416513
+    ]
+  },
+  "cloud": {
+    "file": "cloud.ply",
+    "points": 352531
+  },
+  "keyframes": [
+    {
+      "id": 0,
+      "position": [
+        10.568,
+        2.709,
+        1.365
+      ],
+      "rotation": [
+        -0.87822,
+        0.07857,
+        0.00605,
+        0.47172
+      ],
+      "heading": 1.49439,
+      "t": 0.142798083,
+      "image": "keyframes/0000.jpg"
+    },
+    {
+      "id": 1,
+      "position": [
+        10.893,
+        2.866,
+        1.264
+      ],
+      "rotation": [
+        -0.86995,
+        -0.14327,
+        0.23856,
+        0.40712
+      ],
+      "heading": 2.26406,
+      "t": 0.606168916,
+      "image": "keyframes/0001.jpg"
+    },
+    {
+      "id": 2,
+      "position": [
+        10.991,
+        2.022,
+        1.417
+      ],
+      "rotation": [
+        -0.82935,
+        -0.00614,
+        -0.03994,
+        0.55726
+      ],
+      "heading": 1.50665,
+      "t": 1.532767,
+      "image": "keyframes/0002.jpg"
+    },
+    {
+      "id": 3,
+      "position": [
+        10.953,
+        2.0,
+        1.451
+      ],
+      "rotation": [
+        -0.7186,
+        0.27057,
+        -0.23846,
+        0.59459
+      ],
+      "heading": 0.82928,
+      "t": 2.150161041,
+      "image": "keyframes/0003.jpg"
+    },
+    {
+      "id": 4,
+      "position": [
+        11.435,
+        2.514,
+        1.542
+      ],
+      "rotation": [
+        -0.75127,
+        0.17597,
+        -0.14066,
+        0.62036
+      ],
+      "heading": 1.11775,
+      "t": 3.950507666,
+      "image": "keyframes/0004.jpg"
+    },
+    {
+      "id": 5,
+      "position": [
+        11.9,
+        2.959,
+        1.541
+      ],
+      "rotation": [
+        -0.73752,
+        0.20031,
+        -0.15958,
+        0.62488
+      ],
+      "heading": 1.05556,
+      "t": 5.182813041,
+      "image": "keyframes/0005.jpg"
+    },
+    {
+      "id": 6,
+      "position": [
+        12.345,
+        3.42,
+        1.531
+      ],
+      "rotation": [
+        -0.73739,
+        0.19002,
+        -0.14519,
+        0.63172
+      ],
+      "heading": 1.09268,
+      "t": 5.4086335,
+      "image": "keyframes/0006.jpg"
+    },
+    {
+      "id": 7,
+      "position": [
+        12.751,
+        3.875,
+        1.513
+      ],
+      "rotation": [
+        -0.68568,
+        0.32562,
+        -0.26107,
+        0.59636
+      ],
+      "heading": 0.7148,
+      "t": 5.95175125,
+      "image": "keyframes/0007.jpg"
+    },
+    {
+      "id": 8,
+      "position": [
+        13.098,
+        4.284,
+        1.5
+      ],
+      "rotation": [
+        -0.6514,
+        0.37624,
+        -0.34175,
+        0.56331
+      ],
+      "heading": 0.50169,
+      "t": 6.542887291,
+      "image": "keyframes/0008.jpg"
+    },
+    {
+      "id": 9,
+      "position": [
+        13.419,
+        4.722,
+        1.504
+      ],
+      "rotation": [
+        -0.62652,
+        0.40963,
+        -0.37778,
+        0.54494
+      ],
+      "heading": 0.38556,
+      "t": 7.225376083,
+      "image": "keyframes/0009.jpg"
+    },
+    {
+      "id": 10,
+      "position": [
+        13.817,
+        5.126,
+        1.504
+      ],
+      "rotation": [
+        -0.64159,
+        0.38333,
+        -0.37219,
+        0.55037
+      ],
+      "heading": 0.43763,
+      "t": 7.805248958,
+      "image": "keyframes/0010.jpg"
+    },
+    {
+      "id": 11,
+      "position": [
+        13.857,
+        5.677,
+        1.531
+      ],
+      "rotation": [
+        -0.76684,
+        0.06514,
+        -0.11658,
+        0.62779
+      ],
+      "heading": 1.30244,
+      "t": 8.36297275,
+      "image": "keyframes/0011.jpg"
+    },
+    {
+      "id": 12,
+      "position": [
+        13.846,
+        6.258,
+        1.49
+      ],
+      "rotation": [
+        -0.84649,
+        -0.20325,
+        0.07365,
+        0.48654
+      ],
+      "heading": 1.95668,
+      "t": 9.178994083,
+      "image": "keyframes/0012.jpg"
+    },
+    {
+      "id": 13,
+      "position": [
+        13.387,
+        6.71,
+        1.493
+      ],
+      "rotation": [
+        -0.69607,
+        -0.42,
+        0.30439,
+        0.49642
+      ],
+      "heading": 2.66375,
+      "t": 9.953640875,
+      "image": "keyframes/0013.jpg"
+    },
+    {
+      "id": 14,
+      "position": [
+        12.879,
+        6.786,
+        1.506
+      ],
+      "rotation": [
+        -0.56635,
+        -0.53673,
+        0.40935,
+        0.47286
+      ],
+      "heading": 3.04288,
+      "t": 10.603159416,
+      "image": "keyframes/0014.jpg"
+    },
+    {
+      "id": 15,
+      "position": [
+        12.325,
+        6.767,
+        1.521
+      ],
+      "rotation": [
+        -0.52143,
+        -0.54753,
+        0.47744,
+        0.44762
+      ],
+      "heading": -3.08496,
+      "t": 11.23038575,
+      "image": "keyframes/0015.jpg"
+    },
+    {
+      "id": 16,
+      "position": [
+        11.804,
+        6.767,
+        1.535
+      ],
+      "rotation": [
+        -0.49128,
+        -0.55365,
+        0.51808,
+        0.42861
+      ],
+      "heading": -2.98775,
+      "t": 12.378131333,
+      "image": "keyframes/0016.jpg"
+    },
+    {
+      "id": 17,
+      "position": [
+        10.887,
+        6.729,
+        1.496
+      ],
+      "rotation": [
+        -0.51823,
+        -0.50973,
+        0.51358,
+        0.4559
+      ],
+      "heading": -3.09045,
+      "t": 12.797431541,
+      "image": "keyframes/0017.jpg"
+    },
+    {
+      "id": 18,
+      "position": [
+        10.084,
+        6.806,
+        1.5
+      ],
+      "rotation": [
+        -0.51347,
+        -0.51047,
+        0.51909,
+        0.45423
+      ],
+      "heading": -3.07798,
+      "t": 13.149154916,
+      "image": "keyframes/0018.jpg"
+    },
+    {
+      "id": 19,
+      "position": [
+        9.587,
+        6.884,
+        1.505
+      ],
+      "rotation": [
+        -0.51545,
+        -0.50933,
+        0.51912,
+        0.45322
+      ],
+      "heading": -3.0799,
+      "t": 13.55859475,
+      "image": "keyframes/0019.jpg"
+    },
+    {
+      "id": 20,
+      "position": [
+        8.902,
+        6.993,
+        1.509
+      ],
+      "rotation": [
+        -0.51428,
+        -0.51399,
+        0.52489,
+        0.44252
+      ],
+      "heading": -3.05692,
+      "t": 14.094095208,
+      "image": "keyframes/0020.jpg"
+    },
+    {
+      "id": 21,
+      "position": [
+        8.375,
+        7.041,
+        1.514
+      ],
+      "rotation": [
+        -0.50457,
+        -0.52739,
+        0.53365,
+        0.42719
+      ],
+      "heading": -3.00915,
+      "t": 14.492386291,
+      "image": "keyframes/0021.jpg"
+    },
+    {
+      "id": 22,
+      "position": [
+        7.738,
+        7.129,
+        1.497
+      ],
+      "rotation": [
+        -0.49512,
+        -0.53692,
+        0.54102,
+        0.41698
+      ],
+      "heading": -2.97236,
+      "t": 15.028700041,
+      "image": "keyframes/0022.jpg"
+    },
+    {
+      "id": 23,
+      "position": [
+        7.081,
+        7.063,
+        1.491
+      ],
+      "rotation": [
+        -0.50636,
+        -0.53161,
+        0.52877,
+        0.4259
+      ],
+      "heading": -3.00992,
+      "t": 15.548956625,
+      "image": "keyframes/0023.jpg"
+    },
+    {
+      "id": 24,
+      "position": [
+        6.385,
+        7.035,
+        1.488
+      ],
+      "rotation": [
+        -0.46904,
+        -0.57573,
+        0.54633,
+        0.38738
+      ],
+      "heading": -2.87122,
+      "t": 16.164038875,
+      "image": "keyframes/0024.jpg"
+    },
+    {
+      "id": 25,
+      "position": [
+        5.658,
+        6.974,
+        1.496
+      ],
+      "rotation": [
+        -0.48805,
+        -0.56009,
+        0.53842,
+        0.39776
+      ],
+      "heading": -2.92383,
+      "t": 16.749891958,
+      "image": "keyframes/0025.jpg"
+    },
+    {
+      "id": 26,
+      "position": [
+        5.115,
+        7.026,
+        1.48
+      ],
+      "rotation": [
+        -0.50086,
+        -0.54587,
+        0.52872,
+        0.41426
+      ],
+      "heading": -2.97783,
+      "t": 17.308662458,
+      "image": "keyframes/0026.jpg"
+    },
+    {
+      "id": 27,
+      "position": [
+        4.594,
+        6.958,
+        1.46
+      ],
+      "rotation": [
+        -0.49661,
+        -0.55877,
+        0.52772,
+        0.40333
+      ],
+      "heading": -2.94994,
+      "t": 17.85250025,
+      "image": "keyframes/0027.jpg"
+    },
+    {
+      "id": 28,
+      "position": [
+        4.107,
+        6.834,
+        1.477
+      ],
+      "rotation": [
+        -0.45087,
+        -0.60598,
+        0.54536,
+        0.36346
+      ],
+      "heading": -2.79833,
+      "t": 18.175022916,
+      "image": "keyframes/0028.jpg"
+    },
+    {
+      "id": 29,
+      "position": [
+        3.461,
+        6.585,
+        1.465
+      ],
+      "rotation": [
+        -0.27758,
+        -0.71201,
+        0.60612,
+        0.22047
+      ],
+      "heading": -2.2914,
+      "t": 18.966235666,
+      "image": "keyframes/0029.jpg"
+    },
+    {
+      "id": 30,
+      "position": [
+        2.934,
+        6.085,
+        1.474
+      ],
+      "rotation": [
+        -0.21639,
+        -0.73469,
+        0.62579,
+        0.1476
+      ],
+      "heading": -2.08886,
+      "t": 19.541175916,
+      "image": "keyframes/0030.jpg"
+    },
+    {
+      "id": 31,
+      "position": [
+        2.584,
+        5.413,
+        1.493
+      ],
+      "rotation": [
+        -0.2058,
+        -0.75097,
+        0.61249,
+        0.13621
+      ],
+      "heading": -2.05709,
+      "t": 20.352589541,
+      "image": "keyframes/0031.jpg"
+    },
+    {
+      "id": 32,
+      "position": [
+        2.369,
+        4.93,
+        1.496
+      ],
+      "rotation": [
+        -0.21352,
+        -0.76387,
+        0.5946,
+        0.13177
+      ],
+      "heading": -2.06145,
+      "t": 20.941073958,
+      "image": "keyframes/0032.jpg"
+    },
+    {
+      "id": 33,
+      "position": [
+        2.266,
+        4.38,
+        1.488
+      ],
+      "rotation": [
+        -0.2405,
+        -0.77645,
+        0.5685,
+        0.12686
+      ],
+      "heading": -2.09072,
+      "t": 21.817594416,
+      "image": "keyframes/0033.jpg"
+    },
+    {
+      "id": 34,
+      "position": [
+        2.04,
+        3.921,
+        1.49
+      ],
+      "rotation": [
+        -0.61465,
+        -0.57832,
+        0.38552,
+        0.37298
+      ],
+      "heading": 3.12768,
+      "t": 22.354858541,
+      "image": "keyframes/0034.jpg"
+    },
+    {
+      "id": 35,
+      "position": [
+        2.047,
+        3.874,
+        1.481
+      ],
+      "rotation": [
+        -0.81014,
+        -0.28328,
+        0.15971,
+        0.48776
+      ],
+      "heading": 2.22361,
+      "t": 22.697730833,
+      "image": "keyframes/0035.jpg"
+    },
+    {
+      "id": 36,
+      "position": [
+        2.206,
+        3.839,
+        1.483
+      ],
+      "rotation": [
+        -0.83186,
+        -0.01236,
+        -0.02739,
+        0.55417
+      ],
+      "heading": 1.53627,
+      "t": 23.157492875,
+      "image": "keyframes/0036.jpg"
+    },
+    {
+      "id": 37,
+      "position": [
+        2.216,
+        4.374,
+        1.465
+      ],
+      "rotation": [
+        -0.77052,
+        0.21659,
+        -0.14902,
+        0.58067
+      ],
+      "heading": 1.04556,
+      "t": 25.468372625,
+      "image": "keyframes/0037.jpg"
+    },
+    {
+      "id": 38,
+      "position": [
+        2.009,
+        3.304,
+        1.492
+      ],
+      "rotation": [
+        -0.85061,
+        0.04401,
+        -0.02727,
+        0.52324
+      ],
+      "heading": 1.46703,
+      "t": 30.562402791,
+      "image": "keyframes/0038.jpg"
+    },
+    {
+      "id": 39,
+      "position": [
+        2.0,
+        3.857,
+        1.535
+      ],
+      "rotation": [
+        -0.75524,
+        -0.02476,
+        0.0371,
+        0.65392
+      ],
+      "heading": 1.66024,
+      "t": 32.418640791,
+      "image": "keyframes/0039.jpg"
+    },
+    {
+      "id": 40,
+      "position": [
+        2.14,
+        4.517,
+        1.511
+      ],
+      "rotation": [
+        -0.73379,
+        0.07878,
+        -0.03493,
+        0.67389
+      ],
+      "heading": 1.41206,
+      "t": 33.16848175,
+      "image": "keyframes/0040.jpg"
+    },
+    {
+      "id": 41,
+      "position": [
+        2.237,
+        5.125,
+        1.474
+      ],
+      "rotation": [
+        -0.69231,
+        0.29203,
+        -0.20988,
+        0.6256
+      ],
+      "heading": 0.84794,
+      "t": 33.754939625,
+      "image": "keyframes/0041.jpg"
+    },
+    {
+      "id": 42,
+      "position": [
+        2.565,
+        5.628,
+        1.464
+      ],
+      "rotation": [
+        -0.66252,
+        0.39298,
+        -0.30689,
+        0.55898
+      ],
+      "heading": 0.53334,
+      "t": 34.3768665,
+      "image": "keyframes/0042.jpg"
+    },
+    {
+      "id": 43,
+      "position": [
+        2.921,
+        6.019,
+        1.458
+      ],
+      "rotation": [
+        -0.60112,
+        0.45374,
+        -0.37452,
+        0.54083
+      ],
+      "heading": 0.31855,
+      "t": 34.8956135,
+      "image": "keyframes/0043.jpg"
+    },
+    {
+      "id": 44,
+      "position": [
+        3.48,
+        6.207,
+        1.485
+      ],
+      "rotation": [
+        -0.55379,
+        0.50282,
+        -0.41646,
+        0.51677
+      ],
+      "heading": 0.15527,
+      "t": 35.487023541,
+      "image": "keyframes/0044.jpg"
+    },
+    {
+      "id": 45,
+      "position": [
+        4.113,
+        6.328,
+        1.36
+      ],
+      "rotation": [
+        -0.42207,
+        0.63376,
+        -0.52233,
+        0.3839
+      ],
+      "heading": -0.34946,
+      "t": 36.087819541,
+      "image": "keyframes/0045.jpg"
+    },
+    {
+      "id": 46,
+      "position": [
+        4.584,
+        6.545,
+        1.393
+      ],
+      "rotation": [
+        -0.38715,
+        0.64732,
+        -0.54701,
+        0.36314
+      ],
+      "heading": -0.44572,
+      "t": 36.630563125,
+      "image": "keyframes/0046.jpg"
+    },
+    {
+      "id": 47,
+      "position": [
+        5.199,
+        6.68,
+        1.438
+      ],
+      "rotation": [
+        -0.48827,
+        0.53968,
+        -0.50487,
+        0.46416
+      ],
+      "heading": -0.09196,
+      "t": 37.178166833,
+      "image": "keyframes/0047.jpg"
+    },
+    {
+      "id": 48,
+      "position": [
+        5.837,
+        6.744,
+        1.402
+      ],
+      "rotation": [
+        -0.53098,
+        0.48843,
+        -0.46066,
+        0.51701
+      ],
+      "heading": 0.0993,
+      "t": 37.778485833,
+      "image": "keyframes/0048.jpg"
+    },
+    {
+      "id": 49,
+      "position": [
+        6.394,
+        6.773,
+        1.42
+      ],
+      "rotation": [
+        -0.5402,
+        0.46891,
+        -0.46165,
+        0.52458
+      ],
+      "heading": 0.13425,
+      "t": 38.275738625,
+      "image": "keyframes/0049.jpg"
+    },
+    {
+      "id": 50,
+      "position": [
+        7.073,
+        6.798,
+        1.412
+      ],
+      "rotation": [
+        -0.51648,
+        0.4894,
+        -0.47593,
+        0.51694
+      ],
+      "heading": 0.06819,
+      "t": 38.829562083,
+      "image": "keyframes/0050.jpg"
+    },
+    {
+      "id": 51,
+      "position": [
+        7.67,
+        6.828,
+        1.41
+      ],
+      "rotation": [
+        -0.52872,
+        0.47589,
+        -0.46172,
+        0.5299
+      ],
+      "heading": 0.12118,
+      "t": 39.360698166,
+      "image": "keyframes/0051.jpg"
+    },
+    {
+      "id": 52,
+      "position": [
+        8.411,
+        6.859,
+        1.408
+      ],
+      "rotation": [
+        -0.54201,
+        0.46991,
+        -0.44042,
+        0.53985
+      ],
+      "heading": 0.17223,
+      "t": 39.97236125,
+      "image": "keyframes/0052.jpg"
+    },
+    {
+      "id": 53,
+      "position": [
+        8.939,
+        6.839,
+        1.43
+      ],
+      "rotation": [
+        -0.54749,
+        0.477,
+        -0.43491,
+        0.53253
+      ],
+      "heading": 0.16926,
+      "t": 40.419291583,
+      "image": "keyframes/0053.jpg"
+    },
+    {
+      "id": 54,
+      "position": [
+        9.435,
+        6.928,
+        1.42
+      ],
+      "rotation": [
+        -0.55271,
+        0.47817,
+        -0.4256,
+        0.5336
+      ],
+      "heading": 0.18429,
+      "t": 40.826280166,
+      "image": "keyframes/0054.jpg"
+    },
+    {
+      "id": 55,
+      "position": [
+        9.896,
+        6.72,
+        1.347
+      ],
+      "rotation": [
+        -0.56071,
+        0.47419,
+        -0.41002,
+        0.54095
+      ],
+      "heading": 0.22023,
+      "t": 41.225390083,
+      "image": "keyframes/0055.jpg"
+    },
+    {
+      "id": 56,
+      "position": [
+        10.477,
+        6.823,
+        1.314
+      ],
+      "rotation": [
+        -0.60471,
+        0.44164,
+        -0.35351,
+        0.56063
+      ],
+      "heading": 0.37742,
+      "t": 41.769765166,
+      "image": "keyframes/0056.jpg"
+    },
+    {
+      "id": 57,
+      "position": [
+        11.116,
+        6.832,
+        1.393
+      ],
+      "rotation": [
+        -0.67839,
+        0.35356,
+        -0.25936,
+        0.58951
+      ],
+      "heading": 0.67589,
+      "t": 42.380669333,
+      "image": "keyframes/0057.jpg"
+    },
+    {
+      "id": 58,
+      "position": [
+        11.84,
+        6.997,
+        1.393
+      ],
+      "rotation": [
+        -0.68216,
+        0.34472,
+        -0.26175,
+        0.58934
+      ],
+      "heading": 0.68491,
+      "t": 43.148085625,
+      "image": "keyframes/0058.jpg"
+    },
+    {
+      "id": 59,
+      "position": [
+        12.297,
+        7.123,
+        1.41
+      ],
+      "rotation": [
+        -0.47253,
+        0.57678,
+        -0.50208,
+        0.43813
+      ],
+      "heading": -0.16694,
+      "t": 43.775619166,
+      "image": "keyframes/0059.jpg"
+    },
+    {
+      "id": 60,
+      "position": [
+        12.822,
+        7.152,
+        1.395
+      ],
+      "rotation": [
+        -0.27348,
+        0.69107,
+        -0.60401,
+        0.28776
+      ],
+      "heading": -0.74937,
+      "t": 44.40698175,
+      "image": "keyframes/0060.jpg"
+    },
+    {
+      "id": 61,
+      "position": [
+        13.386,
+        6.934,
+        1.405
+      ],
+      "rotation": [
+        -0.03873,
+        0.76066,
+        -0.64518,
+        0.06025
+      ],
+      "heading": -1.4268,
+      "t": 45.083062875,
+      "image": "keyframes/0061.jpg"
+    },
+    {
+      "id": 62,
+      "position": [
+        13.779,
+        6.528,
+        1.413
+      ],
+      "rotation": [
+        -0.22813,
+        -0.74777,
+        0.60552,
+        0.14882
+      ],
+      "heading": -2.10789,
+      "t": 45.7583535,
+      "image": "keyframes/0062.jpg"
+    },
+    {
+      "id": 63,
+      "position": [
+        13.745,
+        5.999,
+        1.425
+      ],
+      "rotation": [
+        -0.37562,
+        -0.68012,
+        0.57184,
+        0.26334
+      ],
+      "heading": -2.50694,
+      "t": 46.419128166,
+      "image": "keyframes/0063.jpg"
+    },
+    {
+      "id": 64,
+      "position": [
+        13.421,
+        5.484,
+        1.391
+      ],
+      "rotation": [
+        -0.45912,
+        -0.63817,
+        0.52885,
+        0.3198
+      ],
+      "heading": -2.73832,
+      "t": 47.230435083,
+      "image": "keyframes/0064.jpg"
+    },
+    {
+      "id": 65,
+      "position": [
+        12.963,
+        5.007,
+        1.408
+      ],
+      "rotation": [
+        -0.30644,
+        -0.72743,
+        0.5659,
+        0.23811
+      ],
+      "heading": -2.36777,
+      "t": 48.145489916,
+      "image": "keyframes/0065.jpg"
+    },
+    {
+      "id": 66,
+      "position": [
+        12.593,
+        4.511,
+        1.423
+      ],
+      "rotation": [
+        -0.31693,
+        -0.73471,
+        0.55075,
+        0.23756
+      ],
+      "heading": -2.38527,
+      "t": 48.903032666,
+      "image": "keyframes/0066.jpg"
+    },
+    {
+      "id": 67,
+      "position": [
+        12.341,
+        4.05,
+        1.476
+      ],
+      "rotation": [
+        -0.50184,
+        -0.60241,
+        0.48487,
+        0.3875
+      ],
+      "heading": -2.93961,
+      "t": 49.554300958,
+      "image": "keyframes/0067.jpg"
+    },
+    {
+      "id": 68,
+      "position": [
+        11.939,
+        3.663,
+        1.439
+      ],
+      "rotation": [
+        -0.40462,
+        -0.70295,
+        0.4925,
+        0.31557
+      ],
+      "heading": -2.66293,
+      "t": 50.548961083,
+      "image": "keyframes/0068.jpg"
+    },
+    {
+      "id": 69,
+      "position": [
+        11.416,
+        3.697,
+        1.474
+      ],
+      "rotation": [
+        -0.70386,
+        -0.29972,
+        0.30364,
+        0.56794
+      ],
+      "heading": 2.46435,
+      "t": 51.99520925,
+      "image": "keyframes/0069.jpg"
+    },
+    {
+      "id": 70,
+      "position": [
+        11.412,
+        3.711,
+        1.489
+      ],
+      "rotation": [
+        -0.76627,
+        -0.05293,
+        0.0988,
+        0.63267
+      ],
+      "heading": 1.79467,
+      "t": 52.43393875,
+      "image": "keyframes/0070.jpg"
+    },
+    {
+      "id": 71,
+      "position": [
+        11.453,
+        3.773,
+        1.524
+      ],
+      "rotation": [
+        -0.73215,
+        0.19449,
+        -0.14066,
+        0.63745
+      ],
+      "heading": 1.09398,
+      "t": 52.950151083,
+      "image": "keyframes/0071.jpg"
+    },
+    {
+      "id": 72,
+      "position": [
+        11.507,
+        3.895,
+        1.493
+      ],
+      "rotation": [
+        -0.63049,
+        0.40963,
+        -0.35085,
+        0.55821
+      ],
+      "heading": 0.4335,
+      "t": 53.704052458,
+      "image": "keyframes/0072.jpg"
+    },
+    {
+      "id": 73,
+      "position": [
+        11.648,
+        3.92,
+        1.475
+      ],
+      "rotation": [
+        -0.63864,
+        0.53558,
+        -0.35222,
+        0.42571
+      ],
+      "heading": 0.18175,
+      "t": 54.832648375,
+      "image": "keyframes/0073.jpg"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "kind": "walk",
+      "metres": 0.361
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "kind": "walk",
+      "metres": 0.849
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "kind": "walk",
+      "metres": 0.045
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "kind": "walk",
+      "metres": 0.705
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "kind": "walk",
+      "metres": 0.643
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "kind": "walk",
+      "metres": 0.641
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "kind": "walk",
+      "metres": 0.61
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "kind": "walk",
+      "metres": 0.536
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "kind": "walk",
+      "metres": 0.543
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "kind": "walk",
+      "metres": 0.567
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "kind": "walk",
+      "metres": 0.552
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "kind": "walk",
+      "metres": 0.582
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "kind": "walk",
+      "metres": 0.644
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "kind": "walk",
+      "metres": 0.514
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "kind": "walk",
+      "metres": 0.554
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "kind": "walk",
+      "metres": 0.521
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "kind": "walk",
+      "metres": 0.917
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "kind": "walk",
+      "metres": 0.807
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "kind": "walk",
+      "metres": 0.503
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "kind": "walk",
+      "metres": 0.694
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "kind": "walk",
+      "metres": 0.529
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "kind": "walk",
+      "metres": 0.644
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "kind": "walk",
+      "metres": 0.66
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "kind": "walk",
+      "metres": 0.697
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "kind": "walk",
+      "metres": 0.729
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "kind": "walk",
+      "metres": 0.546
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "kind": "walk",
+      "metres": 0.525
+    },
+    {
+      "from": 27,
+      "to": 28,
+      "kind": "walk",
+      "metres": 0.502
+    },
+    {
+      "from": 28,
+      "to": 29,
+      "kind": "walk",
+      "metres": 0.692
+    },
+    {
+      "from": 29,
+      "to": 30,
+      "kind": "walk",
+      "metres": 0.726
+    },
+    {
+      "from": 30,
+      "to": 31,
+      "kind": "walk",
+      "metres": 0.758
+    },
+    {
+      "from": 31,
+      "to": 32,
+      "kind": "walk",
+      "metres": 0.529
+    },
+    {
+      "from": 32,
+      "to": 33,
+      "kind": "walk",
+      "metres": 0.56
+    },
+    {
+      "from": 33,
+      "to": 34,
+      "kind": "walk",
+      "metres": 0.511
+    },
+    {
+      "from": 34,
+      "to": 35,
+      "kind": "walk",
+      "metres": 0.047
+    },
+    {
+      "from": 35,
+      "to": 36,
+      "kind": "walk",
+      "metres": 0.162
+    },
+    {
+      "from": 36,
+      "to": 37,
+      "kind": "walk",
+      "metres": 0.535
+    },
+    {
+      "from": 37,
+      "to": 38,
+      "kind": "walk",
+      "metres": 1.09
+    },
+    {
+      "from": 38,
+      "to": 39,
+      "kind": "walk",
+      "metres": 0.553
+    },
+    {
+      "from": 39,
+      "to": 40,
+      "kind": "walk",
+      "metres": 0.674
+    },
+    {
+      "from": 40,
+      "to": 41,
+      "kind": "walk",
+      "metres": 0.616
+    },
+    {
+      "from": 41,
+      "to": 42,
+      "kind": "walk",
+      "metres": 0.601
+    },
+    {
+      "from": 42,
+      "to": 43,
+      "kind": "walk",
+      "metres": 0.528
+    },
+    {
+      "from": 43,
+      "to": 44,
+      "kind": "walk",
+      "metres": 0.589
+    },
+    {
+      "from": 44,
+      "to": 45,
+      "kind": "walk",
+      "metres": 0.644
+    },
+    {
+      "from": 45,
+      "to": 46,
+      "kind": "walk",
+      "metres": 0.519
+    },
+    {
+      "from": 46,
+      "to": 47,
+      "kind": "walk",
+      "metres": 0.63
+    },
+    {
+      "from": 47,
+      "to": 48,
+      "kind": "walk",
+      "metres": 0.641
+    },
+    {
+      "from": 48,
+      "to": 49,
+      "kind": "walk",
+      "metres": 0.557
+    },
+    {
+      "from": 49,
+      "to": 50,
+      "kind": "walk",
+      "metres": 0.68
+    },
+    {
+      "from": 50,
+      "to": 51,
+      "kind": "walk",
+      "metres": 0.598
+    },
+    {
+      "from": 51,
+      "to": 52,
+      "kind": "walk",
+      "metres": 0.742
+    },
+    {
+      "from": 52,
+      "to": 53,
+      "kind": "walk",
+      "metres": 0.528
+    },
+    {
+      "from": 53,
+      "to": 54,
+      "kind": "walk",
+      "metres": 0.504
+    },
+    {
+      "from": 54,
+      "to": 55,
+      "kind": "walk",
+      "metres": 0.506
+    },
+    {
+      "from": 55,
+      "to": 56,
+      "kind": "walk",
+      "metres": 0.59
+    },
+    {
+      "from": 56,
+      "to": 57,
+      "kind": "walk",
+      "metres": 0.639
+    },
+    {
+      "from": 57,
+      "to": 58,
+      "kind": "walk",
+      "metres": 0.742
+    },
+    {
+      "from": 58,
+      "to": 59,
+      "kind": "walk",
+      "metres": 0.474
+    },
+    {
+      "from": 59,
+      "to": 60,
+      "kind": "walk",
+      "metres": 0.526
+    },
+    {
+      "from": 60,
+      "to": 61,
+      "kind": "walk",
+      "metres": 0.605
+    },
+    {
+      "from": 61,
+      "to": 62,
+      "kind": "walk",
+      "metres": 0.565
+    },
+    {
+      "from": 62,
+      "to": 63,
+      "kind": "walk",
+      "metres": 0.53
+    },
+    {
+      "from": 63,
+      "to": 64,
+      "kind": "walk",
+      "metres": 0.608
+    },
+    {
+      "from": 64,
+      "to": 65,
+      "kind": "walk",
+      "metres": 0.661
+    },
+    {
+      "from": 65,
+      "to": 66,
+      "kind": "walk",
+      "metres": 0.619
+    },
+    {
+      "from": 66,
+      "to": 67,
+      "kind": "walk",
+      "metres": 0.526
+    },
+    {
+      "from": 67,
+      "to": 68,
+      "kind": "walk",
+      "metres": 0.558
+    },
+    {
+      "from": 68,
+      "to": 69,
+      "kind": "walk",
+      "metres": 0.524
+    },
+    {
+      "from": 69,
+      "to": 70,
+      "kind": "walk",
+      "metres": 0.015
+    },
+    {
+      "from": 70,
+      "to": 71,
+      "kind": "walk",
+      "metres": 0.074
+    },
+    {
+      "from": 71,
+      "to": 72,
+      "kind": "walk",
+      "metres": 0.133
+    },
+    {
+      "from": 72,
+      "to": 73,
+      "kind": "walk",
+      "metres": 0.143
+    },
+    {
+      "from": 5,
+      "to": 68,
+      "kind": "crossing",
+      "metres": 0.705
+    },
+    {
+      "from": 8,
+      "to": 66,
+      "kind": "crossing",
+      "metres": 0.554
+    },
+    {
+      "from": 11,
+      "to": 63,
+      "kind": "crossing",
+      "metres": 0.341
+    },
+    {
+      "from": 14,
+      "to": 60,
+      "kind": "crossing",
+      "metres": 0.37
+    },
+    {
+      "from": 17,
+      "to": 57,
+      "kind": "crossing",
+      "metres": 0.251
+    },
+    {
+      "from": 19,
+      "to": 54,
+      "kind": "crossing",
+      "metres": 0.158
+    },
+    {
+      "from": 22,
+      "to": 51,
+      "kind": "crossing",
+      "metres": 0.308
+    },
+    {
+      "from": 25,
+      "to": 48,
+      "kind": "crossing",
+      "metres": 0.292
+    },
+    {
+      "from": 28,
+      "to": 45,
+      "kind": "crossing",
+      "metres": 0.506
+    },
+    {
+      "from": 31,
+      "to": 42,
+      "kind": "crossing",
+      "metres": 0.216
+    },
+    {
+      "from": 34,
+      "to": 40,
+      "kind": "crossing",
+      "metres": 0.604
+    }
+  ],
+  "places": [
+    {
+      "id": "stairs",
+      "label": "Stairs",
+      "keyframe": 65,
+      "hazards": [
+        "stairs"
+      ],
+      "signs": []
+    },
+    {
+      "id": "lift",
+      "label": "Lift",
+      "keyframe": 32,
+      "hazards": [],
+      "signs": []
+    },
+    {
+      "id": "accessible-toilet",
+      "label": "Accessible toilet",
+      "keyframe": 9,
+      "hazards": [],
+      "signs": []
+    },
+    {
+      "id": "emergency-exit",
+      "label": "Emergency exit",
+      "keyframe": 24,
+      "hazards": [],
+      "signs": []
+    },
+    {
+      "id": "staff-only-door",
+      "label": "Staff only door",
+      "keyframe": 29,
+      "hazards": [],
+      "signs": [
+        "STAFF ONLY"
+      ]
+    },
+    {
+      "id": "cleaning-room",
+      "label": "Cleaning room",
+      "keyframe": 61,
+      "hazards": [],
+      "signs": [
+        "SIIVOUS"
+      ]
+    }
+  ],
+  "hazards": [
+    {
+      "hazard": "stairs",
+      "keyframe": 69
+    },
+    {
+      "hazard": "door",
+      "keyframe": 5
+    },
+    {
+      "hazard": "narrow passage",
+      "keyframe": 13
+    },
+    {
+      "hazard": "door",
+      "keyframe": 9
+    },
+    {
+      "hazard": "door",
+      "keyframe": 21
+    },
+    {
+      "hazard": "door",
+      "keyframe": 60
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 0
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 1
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 64
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 65
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 66
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 67
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 68
+    },
+    {
+      "hazard": "stairs",
+      "keyframe": 70
+    }
+  ]
+}

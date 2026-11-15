@@ -1,0 +1,65 @@
+{
+  "model": "eleven_v4",
+  "voices": {
+    "assistant": "SAz9YHcvj6GT2YYXdXww",
+    "actor": "bIHbv24MWmeRgasZH58o"
+  },
+  "lines": [
+    { "id": "actor-ask", "voice": "actor", "text": "Hey Luotsi. Find me an energy drink." },
+    {
+      "id": "a1-route",
+      "voice": "assistant",
+      "text": "Energy drink cooler. Thirty metres. I will guide you."
+    },
+    { "id": "a2-forward", "voice": "assistant", "text": "Walk forward." },
+    { "id": "a3-left", "voice": "assistant", "text": "A little left." },
+    { "id": "a4-wait", "voice": "assistant", "text": "Wait. Someone is crossing." },
+    { "id": "a5-clear", "voice": "assistant", "text": "Clear. Go on." },
+    { "id": "a6-cooler", "voice": "assistant", "text": "The cooler is in front of you." },
+    { "id": "a7-shelf", "voice": "assistant", "text": "Top shelf. To the right." },
+    { "id": "a8-higher", "voice": "assistant", "text": "A little higher." },
+    { "id": "a9-got", "voice": "assistant", "text": "You have it." }
+  ],
+  "effects": [
+    {
+      "id": "fx-riser",
+      "seconds": 3,
+      "text": "Cinematic riser, airy synth swell that builds for three seconds and ends in a deep soft sub boom"
+    },
+    {
+      "id": "fx-whoosh",
+      "seconds": 2,
+      "text": "Smooth fast cinematic whoosh, camera diving down, airy, no impact"
+    },
+    {
+      "id": "fx-chime",
+      "seconds": 1,
+      "text": "Soft two-note assistant activation chime, warm glass tone, short"
+    },
+    {
+      "id": "fx-alert",
+      "seconds": 1,
+      "text": "Gentle low two-tone alert, soft marimba, calm warning, short"
+    },
+    {
+      "id": "fx-tick",
+      "seconds": 0.5,
+      "text": "Single soft woodblock tick, dry, short, no reverb"
+    },
+    {
+      "id": "fx-can",
+      "seconds": 2,
+      "text": "Aluminium drink can opened with a crisp crack and fizz, close microphone"
+    },
+    {
+      "id": "fx-hall",
+      "seconds": 20,
+      "text": "Large indoor event hall ambience, many people talking quietly and typing on laptops, distant low electronic music, steady room tone"
+    }
+  ],
+  "music": {
+    "id": "music",
+    "seconds": 82,
+    "text": "Cinematic minimal electronic score for a technology film, 82 seconds, instrumental, no vocals. Starts with a low warm drone and sparse piano notes for 12 seconds. A soft pulsing synth arpeggio enters at 14 seconds and grows with wide pads, hopeful and focused, 100 bpm. At 44 seconds everything drops to the drone alone for 6 seconds. At 52 seconds the pulse returns stronger, with a gentle rising motion. At 68 seconds it resolves into a calm major chord and fades out. Modern, clean, not sad, no drums fill, no guitar."
+  }
+}

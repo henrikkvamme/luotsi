@@ -1,0 +1,11 @@
+{
+  "endpoint": "kling/v4/image-to-video",
+  "seconds": 5,
+  "usd_per_second": 0.235,
+  "args": {
+    "start_image_url": "@gen/in/t1-last.png",
+    "duration": 5,
+    "resolution": "1080p",
+    "prompt": "The young blond man with black thick-framed glasses, silver over-ear headphones and a grey hoodie sits at the table in the dark neon hackathon hall. He is blind: his gaze stays unfocused and never meets the camera. 0-2s: he lowers his hand from the glasses and lifts a slim red energy drink can with a black logo into the frame with his right hand. 2-4s: he opens the can with his thumb, a small relaxed smile. 4-5s: he takes a short sip. Same face, same hair, same glasses, same hoodie and lanyard for the whole shot. Camera: locked, 50mm lens, shallow depth of field. iPhone footage look, soft film grain. No cuts, no text."
+  }
+}

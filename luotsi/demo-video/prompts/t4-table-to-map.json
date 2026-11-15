@@ -1,0 +1,12 @@
+{
+  "endpoint": "kling/v4/image-to-video",
+  "seconds": 5,
+  "usd_per_second": 0.235,
+  "args": {
+    "start_image_url": "@gen/in/table-0526-169.jpg",
+    "end_image_url": "@gen/in/map-t11.png",
+    "duration": 5,
+    "resolution": "1080p",
+    "prompt": "One continuous shot, no cuts. 0-1.5s: a soft ring of warm golden light spreads out from the man at the table across the hall. Where the ring passes, every surface, person and table turns into a cloud of small glowing white and coloured dots on black. 1.5-5s: the camera rises fast and smoothly up and back through the dark ceiling until the whole hall is seen from above as a 3D map made of fine glowing dots inside a thin wireframe box, on a black background. The dots stay small, sharp and stable. No text."
+  }
+}

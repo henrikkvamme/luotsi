@@ -1,0 +1,11 @@
+{
+  "endpoint": "kling/v4/image-to-video",
+  "seconds": 6,
+  "usd_per_second": 0.235,
+  "args": {
+    "start_image_url": "@gen/in/table-0524-169.jpg",
+    "duration": 6,
+    "resolution": "1080p",
+    "prompt": "Documentary shot in a large dark hackathon hall with neon tubes. The young blond man in the grey hoodie sits at the table. He is blind: his eyes do not fix on the camera, his gaze drifts slightly past it. 0-2s: he takes a pair of black Ray-Ban Wayfarer smart glasses with thick black frames and clear lenses from the pocket of his hoodie. 2-5s: he puts them on with both hands, the temples slide under the ear cups of his silver over-ear headphones. 5-6s: he says a short phrase, calm. Same face, same hair, same hoodie, same lanyard for the whole shot. Camera: locked tripod, 50mm lens, shallow depth of field, very slow push-in. iPhone footage look, soft film grain. No cuts, no text."
+  }
+}

@@ -1,0 +1,28 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.nitro
+.tanstack
+.wrangler
+.output
+.vinxi
+__unconfig*
+todos.json
+.verify
+.env.local
+.env.*.local
+
+# Real maps stay out of Git (size, and keyframes show people): only the stub and the synthetic hype hall (py/hype_venue.py) are tracked.
+public/maps/*
+!public/maps/stub
+!public/maps/hype
+!public/maps/lounge
+# Reviewed scans from luotsi_world (corridor: level 3 by the staff lift; yoga: Hype Yoga to the lockers).
+!public/maps/corridor
+!public/maps/yoga
+# Search and place indexes are rebuilt by the service and are not needed by the app.
+public/maps/*/index.npz
+public/maps/*/search.npz

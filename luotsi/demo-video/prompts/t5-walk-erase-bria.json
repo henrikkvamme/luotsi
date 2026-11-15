@@ -1,0 +1,11 @@
+{
+  "endpoint": "bria/video/erase/prompt",
+  "seconds": 4.8,
+  "usd_per_second": 0.14,
+  "args": {
+    "video_url": "@gen/in/walk-5-9.8.mp4",
+    "prompt": "the man in the black sweater and dark trousers walking away from the camera in the centre",
+    "preserve_audio": false,
+    "auto_trim": true
+  }
+}

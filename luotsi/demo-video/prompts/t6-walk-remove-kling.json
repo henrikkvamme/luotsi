@@ -1,0 +1,11 @@
+{
+  "endpoint": "kling/v4/video-to-video/edit",
+  "seconds": 8,
+  "usd_per_second": 0.235,
+  "args": {
+    "video_url": "@gen/in/walk-5-13.mp4",
+    "resolution": "1080p",
+    "keep_audio": false,
+    "prompt": "Erase one person from @Video1: the bald man in the black sweater and dark trousers who walks away from the camera in the centre of the frame, with his shadow. Where he was, show the empty grey hall floor and the lit drink coolers behind him. Nobody walks in front of the camera. Change nothing else: same framing, same camera motion, same hall, same white tent, same coolers, same other people."
+  }
+}

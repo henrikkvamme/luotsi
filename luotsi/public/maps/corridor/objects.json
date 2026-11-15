@@ -1,0 +1,520 @@
+{
+ "version": 1,
+ "mapId": "corridor",
+ "detector": "google/owlv2-base-patch16-ensemble",
+ "objects": [
+  {
+   "label": "refrigerator",
+   "position": [
+    1.819,
+    5.626,
+    1.19
+   ],
+   "score": 0.649,
+   "seen": 3,
+   "seenFrom": 27,
+   "box": [
+    0.001,
+    0.211,
+    0.379,
+    0.786
+   ],
+   "id": 0,
+   "keyframe": 41
+  },
+  {
+   "label": "refrigerator",
+   "position": [
+    6.208,
+    5.71,
+    1.094
+   ],
+   "score": 0.618,
+   "seen": 2,
+   "seenFrom": 46,
+   "box": [
+    0.0,
+    0.008,
+    0.995,
+    0.997
+   ],
+   "id": 1,
+   "keyframe": 49
+  },
+  {
+   "label": "trash bin",
+   "position": [
+    14.384,
+    9.09,
+    0.618
+   ],
+   "score": 0.594,
+   "seen": 1,
+   "seenFrom": 11,
+   "box": [
+    0.321,
+    0.5,
+    0.379,
+    0.592
+   ],
+   "id": 2,
+   "keyframe": 61
+  },
+  {
+   "label": "door",
+   "position": [
+    12.929,
+    5.441,
+    0.633
+   ],
+   "score": 0.588,
+   "seen": 8,
+   "seenFrom": 5,
+   "box": [
+    0.138,
+    0.213,
+    0.527,
+    0.949
+   ],
+   "id": 3,
+   "keyframe": 65
+  },
+  {
+   "label": "exit sign",
+   "position": [
+    5.64,
+    5.602,
+    1.679
+   ],
+   "score": 0.587,
+   "seen": 9,
+   "seenFrom": 45,
+   "box": [
+    0.589,
+    0.222,
+    0.735,
+    0.296
+   ],
+   "id": 4,
+   "keyframe": 48
+  },
+  {
+   "label": "door",
+   "position": [
+    13.285,
+    4.285,
+    0.803
+   ],
+   "score": 0.572,
+   "seen": 7,
+   "seenFrom": 73,
+   "box": [
+    0.006,
+    0.011,
+    0.999,
+    0.744
+   ],
+   "id": 5,
+   "keyframe": 8
+  },
+  {
+   "label": "staircase",
+   "position": [
+    12.263,
+    4.99,
+    1.186
+   ],
+   "score": 0.554,
+   "seen": 2,
+   "seenFrom": 65,
+   "box": [
+    0.645,
+    0.286,
+    1.0,
+    0.785
+   ],
+   "id": 6,
+   "keyframe": 66
+  },
+  {
+   "label": "fire extinguisher",
+   "position": [
+    1.512,
+    4.152,
+    0.757
+   ],
+   "score": 0.544,
+   "seen": 2,
+   "seenFrom": 30,
+   "box": [
+    0.646,
+    0.559,
+    0.679,
+    0.603
+   ],
+   "id": 7,
+   "keyframe": 39
+  },
+  {
+   "label": "exit sign",
+   "position": [
+    1.848,
+    5.781,
+    2.101
+   ],
+   "score": 0.54,
+   "seen": 11,
+   "seenFrom": 20,
+   "box": [
+    0.345,
+    0.395,
+    0.405,
+    0.414
+   ],
+   "id": 8,
+   "keyframe": 42
+  },
+  {
+   "label": "elevator",
+   "position": [
+    12.907,
+    5.314,
+    1.081
+   ],
+   "score": 0.509,
+   "seen": 2,
+   "seenFrom": 62,
+   "box": [
+    0.0,
+    0.011,
+    0.997,
+    1.0
+   ],
+   "id": 9,
+   "keyframe": 65
+  },
+  {
+   "label": "refrigerator",
+   "position": [
+    11.095,
+    7.872,
+    0.756
+   ],
+   "score": 0.502,
+   "seen": 3,
+   "seenFrom": 51,
+   "box": [
+    0.229,
+    0.569,
+    0.378,
+    0.652
+   ],
+   "id": 10,
+   "keyframe": 57
+  },
+  {
+   "label": "door",
+   "position": [
+    15.718,
+    5.625,
+    1.017
+   ],
+   "score": 0.498,
+   "seen": 3,
+   "seenFrom": 59,
+   "box": [
+    0.687,
+    0.283,
+    0.998,
+    0.765
+   ],
+   "id": 11,
+   "keyframe": 11
+  },
+  {
+   "label": "door",
+   "position": [
+    13.465,
+    5.496,
+    1.177
+   ],
+   "score": 0.489,
+   "seen": 1,
+   "seenFrom": 62,
+   "box": [
+    0.0,
+    0.197,
+    0.329,
+    0.822
+   ],
+   "id": 12,
+   "keyframe": 64
+  },
+  {
+   "label": "door",
+   "position": [
+    15.249,
+    5.103,
+    1.221
+   ],
+   "score": 0.488,
+   "seen": 2,
+   "seenFrom": 8,
+   "box": [
+    0.439,
+    0.258,
+    0.995,
+    0.816
+   ],
+   "id": 13,
+   "keyframe": 10
+  },
+  {
+   "label": "staircase",
+   "position": [
+    10.637,
+    4.011,
+    0.648
+   ],
+   "score": 0.485,
+   "seen": 6,
+   "seenFrom": 66,
+   "box": [
+    0.71,
+    0.419,
+    0.997,
+    0.849
+   ],
+   "id": 14,
+   "keyframe": 70
+  },
+  {
+   "label": "trash bin",
+   "position": [
+    10.94,
+    7.826,
+    0.681
+   ],
+   "score": 0.468,
+   "seen": 7,
+   "seenFrom": 49,
+   "box": [
+    0.343,
+    0.545,
+    0.412,
+    0.615
+   ],
+   "id": 15,
+   "keyframe": 57
+  },
+  {
+   "label": "refrigerator",
+   "position": [
+    13.243,
+    5.454,
+    0.955
+   ],
+   "score": 0.456,
+   "seen": 2,
+   "seenFrom": 61,
+   "box": [
+    0.691,
+    0.178,
+    0.999,
+    0.993
+   ],
+   "id": 16,
+   "keyframe": 64
+  },
+  {
+   "label": "fire extinguisher",
+   "position": [
+    5.917,
+    5.684,
+    1.508
+   ],
+   "score": 0.447,
+   "seen": 3,
+   "seenFrom": 19,
+   "box": [
+    0.128,
+    0.457,
+    0.145,
+    0.502
+   ],
+   "id": 17,
+   "keyframe": 48
+  },
+  {
+   "label": "refrigerator",
+   "position": [
+    14.3,
+    8.774,
+    0.246
+   ],
+   "score": 0.445,
+   "seen": 6,
+   "seenFrom": 58,
+   "box": [
+    0.391,
+    0.531,
+    0.804,
+    0.717
+   ],
+   "id": 18,
+   "keyframe": 61
+  },
+  {
+   "label": "door",
+   "position": [
+    14.358,
+    2.846,
+    1.233
+   ],
+   "score": 0.437,
+   "seen": 1,
+   "seenFrom": 61,
+   "box": [
+    0.183,
+    0.274,
+    0.52,
+    0.615
+   ],
+   "id": 19,
+   "keyframe": 7
+  },
+  {
+   "label": "trash bin",
+   "position": [
+    1.516,
+    4.96,
+    0.39
+   ],
+   "score": 0.435,
+   "seen": 5,
+   "seenFrom": 23,
+   "box": [
+    0.135,
+    0.552,
+    0.251,
+    0.631
+   ],
+   "id": 20,
+   "keyframe": 41
+  },
+  {
+   "label": "fire extinguisher",
+   "position": [
+    5.827,
+    7.178,
+    2.115
+   ],
+   "score": 0.404,
+   "seen": 1,
+   "seenFrom": 44,
+   "box": [
+    0.086,
+    0.202,
+    0.183,
+    0.264
+   ],
+   "id": 21,
+   "keyframe": 25
+  },
+  {
+   "label": "door",
+   "position": [
+    1.851,
+    5.447,
+    1.148
+   ],
+   "score": 0.399,
+   "seen": 3,
+   "seenFrom": 36,
+   "box": [
+    0.0,
+    0.0,
+    0.293,
+    0.807
+   ],
+   "id": 22,
+   "keyframe": 41
+  },
+  {
+   "label": "door",
+   "position": [
+    5.576,
+    5.703,
+    1.01
+   ],
+   "score": 0.397,
+   "seen": 4,
+   "seenFrom": 20,
+   "box": [
+    0.079,
+    0.42,
+    0.18,
+    0.72
+   ],
+   "id": 23,
+   "keyframe": 47
+  },
+  {
+   "label": "exit sign",
+   "position": [
+    15.65,
+    6.07,
+    1.515
+   ],
+   "score": 0.37,
+   "seen": 4,
+   "seenFrom": 10,
+   "box": [
+    0.387,
+    0.366,
+    0.522,
+    0.449
+   ],
+   "id": 24,
+   "keyframe": 12
+  },
+  {
+   "label": "fire extinguisher",
+   "position": [
+    12.448,
+    7.099,
+    2.046
+   ],
+   "score": 0.362,
+   "seen": 5,
+   "seenFrom": 56,
+   "box": [
+    0.719,
+    0.045,
+    0.852,
+    0.166
+   ],
+   "id": 25,
+   "keyframe": 59
+  },
+  {
+   "label": "door",
+   "position": [
+    6.593,
+    5.833,
+    1.155
+   ],
+   "score": 0.357,
+   "seen": 3,
+   "seenFrom": 17,
+   "box": [
+    0.266,
+    0.406,
+    0.339,
+    0.625
+   ],
+   "id": 26,
+   "keyframe": 49
+  }
+ ]
+}

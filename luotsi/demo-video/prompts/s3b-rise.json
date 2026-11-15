@@ -1,0 +1,12 @@
+{
+  "endpoint": "kling/v4/image-to-video",
+  "seconds": 6,
+  "usd_per_second": 0.235,
+  "args": {
+    "start_image_url": "@gen/in/t1-last.png",
+    "end_image_url": "@gen/in/map2-t9.png",
+    "duration": 6,
+    "resolution": "1080p",
+    "prompt": "One continuous shot, no cuts, no speed ramps. 0-1.5s: the man holds one finger on the temple of his black glasses. A thin ring of warm golden light starts at the glasses and spreads out across the hall like a scan. Where the ring passes, every surface, person and table turns into a cloud of small glowing white and coloured dots on black. 1.5-6s: the camera rises up and back at one constant, even speed, like a slow crane shot, until the whole hall is seen from above as a 3D map made of fine glowing dots inside a thin wireframe box, on a black background. The camera reaches the final view only in the last half second and never jumps or snaps. The dots stay small, sharp and stable. No text."
+  }
+}

@@ -1,0 +1,5 @@
+source/
+render/
+gen/
+*.pt
+__pycache__/
